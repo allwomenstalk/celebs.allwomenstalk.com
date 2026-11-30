@@ -3,7 +3,7 @@ title: "Vanity Fair’s Taylor Swift Profile and the Regina George Quote, Explai
 description: "May Jeong’s Vanity Fair profile calls Taylor Swift “The Star.” Here’s who made the Regina George comparison, how Swift’s camp has responded, and what’s confirmed."
 url: "https://celebs.allwomenstalk.com/taylor-swift-vanity-fair/"
 category: "celebs"
-last_updated: "2026-11-24"
+last_updated: "2026-11-30"
 ---
 
 # Vanity Fair’s Taylor Swift Profile and the Regina George Quote, Explained
