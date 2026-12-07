@@ -1,32 +1,56 @@
 ---
-title: "How to Hear Meghan Markle’s Christmas Playlist on Magic Radio"
-description: "The Duchess of Sussex is hosting a one-hour special on Monday, Dec. 7, at 2 p.m. Eastern."
+title: "Meghan’s Christmas Radio Special Turns a Family Playlist Into a Holiday Show"
+description: "Archie and Lilibet recorded a greeting for Magic Radio. The hour also supports WellChild and offers two different ways to soundtrack December."
 url: "https://celebs.allwomenstalk.com/meghan-markle-magic-radio-christmas-playlist/"
 category: "celebs"
-last_updated: "2026-12-02"
+last_updated: "2026-12-07"
 ---
 
-# How to Hear Meghan Markle’s Christmas Playlist on Magic Radio
+# Meghan’s Christmas Radio Special Turns a Family Playlist Into a Holiday Show
 
-Meghan, Duchess of Sussex, is hosting her first radio show, and she’s using the hour to play Christmas music. Her _Perfect Christmas Playlist_ airs on Magic Radio on Monday, Dec. 7, at 7 p.m. in the UK. That’s 2 p.m. Eastern and 11 a.m. Pacific. If you have a lunch break and a browser, you already have the easiest way to give it a listen. [Magic Radio’s announcement](https://www.hellorayo.co.uk/magic/station/on-air/meghan-duchess-of-sussex-hosts-magic-radio-special) · [The Guardian’s report](https://www.theguardian.com/uk-news/2026/dec/01/meghan-host-magic-radio-show-favourite-festive-hits)
+Meghan, Duchess of Sussex, hosts a December 7 Christmas edition of _Perfect Playlist_. The songs range from Ella Fitzgerald to Wham!, but one of the most talked-about parts of the program runs much shorter than a song. In a preview reported by [ABC News](https://abcnews.com/GMA/Culture/meghan-markle-shares-christmas-message-archie-lilibet/story?id=138712226), Prince Harry and their children share a recorded holiday greeting, and Lilibet sings the station jingle.
 
-## How to listen live or catch up
+The broadcast is scheduled for **7 p.m. in the UK, 2 p.m. Eastern and 11 a.m. Pacific**, according to [Magic Radio’s program announcement](https://www.hellorayo.co.uk/magic/station/on-air/meghan-duchess-of-sussex-hosts-magic-radio-special) and [ELLE UK’s coverage](https://www.elle.com/uk/life-and-culture/culture/a74627740/archie-and-lilibets-voices/). The station announced it as a one-off special in support of WellChild. The station lists its [web player](https://www.hellorayo.co.uk/magic/), UK digital radio and smart speakers for live listening. For catch-up, Magic Radio lists the Rayo app and has a [page for this specific program](https://www.hellorayo.co.uk/magic/shows/meghan-duchess-of-sussex). If you’re outside the UK, availability can vary by region.
 
-Magic lists its web stream, UK digital radio and smart speakers as ways to tune in. You can open the station’s web player before the start time. If you’re listening on a smart speaker, ask it to play Magic Radio and check that it selected the UK station. Magic also says the special will be available to replay in the Rayo app. If you’re outside the UK, start with the web player, as app and stream availability can vary by region. [Magic Radio’s listening instructions](https://www.hellorayo.co.uk/magic/station/on-air/meghan-duchess-of-sussex-hosts-magic-radio-special) · [Magic Radio’s web player](https://www.hellorayo.co.uk/magic)
+## The greeting, in the context it was shared
 
-## The show started with a conversation about the radio
+Meghan introduces the recording by saying, “Because Christmas is all about family,” before explaining that she asked her family to send good wishes to listeners, as [ABC News reports](https://abcnews.com/GMA/Culture/meghan-markle-shares-christmas-message-archie-lilibet/story?id=138712226). Archie gives a Santa-style greeting. Lilibet takes a turn, helps cue the rest of the family and sings the jingle. Harry finishes with wishes for the people listening.
 
-Meghan talked about missing Magic Radio in Season 2 of _With Love, Meghan_. Tan France teased her about her taste in stations, and she happily accepted the joke. Magic had already made a public offer to put her on the air. Presenter Gaby Roslin later brought up the idea with Prince Harry at September’s WellChild Awards, where a possible Christmas show came up. It’s an unusually tidy origin story for a booking: someone says what she likes to listen to, the people who make it hear her, and eventually she gets to choose the songs herself. [Magic Radio](https://www.hellorayo.co.uk/magic/station/on-air/meghan-duchess-of-sussex-hosts-magic-radio-special) · [PEOPLE on the booking](https://people.com/meghan-markle-to-host-festive-radio-show-on-one-of-her-favorite-stations-12291365)
+Some coverage focused on the children’s American accents. A recorded greeting offered by their parents tells us what listeners heard in that moment. The more interesting radio detail is Lilibet’s familiarity with the station’s jingle. You can picture how a sound repeated in the background at home becomes the thing a child sings without being asked. It makes the clip feel like part of a program about the music a family hears together, as opposed to a separate update about the family.
 
-## Christmas music starts early in the Sussex house
+There’s a reason the station makes sense for the segment. [Town & Country reported](https://www.townandcountrymag.com/society/tradition/a74576780/meghan-markle-magic-radio-christmas-special-2026/) that Meghan had talked about missing Magic Radio when she was living in California. She also said Lilibet starts playing Christmas music in spring. A station can become familiar in the same way a holiday record can, through the voices and snippets you hear often enough to recognize before the title is announced.
 
-Magic says the hour will move among familiar classics, soulful favorites and party songs. Meghan also shares why some of the music means something to her family. According to the station, Princess Lilibet likes Christmas music enough that it can turn up on the school run as early as spring. Magic’s Instagram announcement says the special is in support of WellChild, the children’s charity whose awards helped get the conversation going. [Magic Radio’s program notes](https://www.hellorayo.co.uk/magic/station/on-air/meghan-duchess-of-sussex-hosts-magic-radio-special) · [Magic Radio on Instagram](https://www.instagram.com/p/DgZgEutoBx9/)
+## Two playlists with different jobs
 
-The special belongs to Magic’s existing _Perfect Playlist_ format, and the station has announced this one hour. That makes the family story a useful clue to what the show will feel like. A song can be a party favorite for one person and an entire memory for someone else, especially if it’s one you kept playing in the car for your kids. Magic is promising a glimpse of that connection alongside the songs. [Magic Radio’s program notes](https://www.hellorayo.co.uk/magic/station/on-air/meghan-duchess-of-sussex-hosts-magic-radio-special)
+The published [track lists](https://www.aol.co.uk/articles/meghan-tears-archie-lilibet-join-001817000.html) show why one family might want more than one Christmas queue. The main selection moves from Ella Fitzgerald’s “Christmas Island” and Otis Redding’s “Merry Christmas Baby” to Wham!’s “Last Christmas,” Leona Lewis’s “One More Sleep” and Tracy Chapman’s “O Holy Night.” A separate children’s list includes José Feliciano’s “Feliz Navidad,” Gayla Peevey’s “I Want a Hippopotamus for Christmas,” and the Ronettes’ “Sleigh Ride.”
 
-The station has described the sound of the hour without publishing a song-by-song list. Part of the pleasure of an actual radio special is hearing the segue and finding out what comes next. If you want to make an afternoon of it, give yourself the small luxury of letting somebody else choose the music for an hour.
+There’s a useful distinction in those choices. The main list leaves room for quieter songs that can sit underneath dinner conversation. The children’s list makes more room for choruses everyone can join. If you’re planning a long drive, you can use the same idea in reverse. Start with songs that get everybody singing, then turn the energy down when people want to read or fall asleep. At home, alternate selections from different family members so a familiar record has a chance to become somebody else’s favorite.
 
-**Cover image.** Archive portrait shared by Meghan. Photo by Adam Amengual, courtesy of NYT Cooking. [@meghan on Instagram](https://www.instagram.com/p/DH8rXhzpddq/?hl=en&img_index=1)
+## What WellChild has to do with the broadcast
+
+[WellChild](https://www.wellchild.org.uk/) is a British charity that works with seriously ill children and young people and their families. Its work includes support for the care children with complex needs can receive at home. Harry has an established connection to the charity, and Magic Radio announced its support in the station’s own promotion. If that part of the program is what brings you to it, WellChild’s website is the direct place to see what it does, whom it serves and how it describes its work.
+
+The station’s hook is a royal family’s favorite Christmas songs. What makes the format easy to take home is much simpler. Ask a few people in your life what song they’d put in the first slot and why. One person’s memory is often a better introduction to a record than anything a streaming service can write about it.
+
+_Cover image: AI-generated editorial illustration of a radio microphone._
+
+## References
+
+- [Meghan shares a Christmas message from Archie and Lilibet](https://abcnews.com/GMA/Culture/meghan-markle-shares-christmas-message-archie-lilibet/story?id=138712226), ABC News, December 2026.
+
+- [Program announcement and listening instructions](https://www.hellorayo.co.uk/magic/station/on-air/meghan-duchess-of-sussex-hosts-magic-radio-special), Magic Radio, December 2026.
+
+- [Meghan’s Christmas radio special and the recorded greeting](https://www.elle.com/uk/life-and-culture/culture/a74627740/archie-and-lilibets-voices/), Charlotte Cunnane, ELLE UK, December 7, 2026.
+
+- [Magic Radio live listening](https://www.hellorayo.co.uk/magic/), Rayo.
+
+- [Meghan’s Perfect Christmas Playlist show page](https://www.hellorayo.co.uk/magic/shows/meghan-duchess-of-sussex), Magic Radio.
+
+- [Meghan Markle to host Magic Radio Christmas special](https://www.townandcountrymag.com/society/tradition/a74576780/meghan-markle-magic-radio-christmas-special-2026/), Rachel King, Town & Country, December 1, 2026.
+
+- [The special’s main and children’s track lists](https://www.aol.co.uk/articles/meghan-tears-archie-lilibet-join-001817000.html), AOL, December 7, 2026.
+
+- [WellChild programs and family support](https://www.wellchild.org.uk/), WellChild.
 
 ## Site Information
 
