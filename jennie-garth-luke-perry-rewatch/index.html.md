@@ -22,7 +22,7 @@ That gap between the scene and what someone brings to it is part of the pleasure
 
 ## When familiar TV brings someone to mind
 
-[Cruse Bereavement Support’s guidance on anniversaries and reminders](https://www.cruse.org.uk/understanding-grief/managing-grief/anniversaries-and-reminders/) describes how loss can feel newly present around personal occasions or unexpected reminders. That resource offers context for the wider experience Garth’s story may bring to mind. Her account is her own, and a television scene can prompt a very different reaction from one person to the next.
+[Cruse Bereavement Support’s guidance on anniversaries and reminders](https://www.cruse.org.uk/understanding-grief/managing-grief/coping-with-anniversaries-and-reminders/) describes how loss can feel newly present around personal occasions or unexpected reminders. That resource offers context for the wider experience Garth’s story may bring to mind. Her account is her own, and a television scene can prompt a very different reaction from one person to the next.
 
 Sometimes the reminder is small and quite specific. Think of the person you used to text when a certain show was on, or the family member who always fell asleep before the ending. A detail you barely noticed the first time can be the one that makes you stop the episode years later. It can bring up something funny and sad in the same minute.
 
@@ -40,7 +40,7 @@ _Cover image: AI-generated editorial illustration of a vintage television._
 
 - [What Garth shared about Dylan’s return](https://www.primetimer.com/news/it-feels-so-real-that-hes-back-jennie-garth-reflects-on-grief-over-luke-perry-while-rewatching-iconic-beverly-hills-90210-episode), Primetimer, December 2026.
 
-- [Anniversaries and reminders in grief](https://www.cruse.org.uk/understanding-grief/managing-grief/anniversaries-and-reminders/), Cruse Bereavement Support.
+- [Anniversaries and reminders in grief](https://www.cruse.org.uk/understanding-grief/managing-grief/coping-with-anniversaries-and-reminders/), Cruse Bereavement Support.
 
 ## Site Information
 
