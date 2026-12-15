@@ -1,12 +1,12 @@
 ---
-title: "Who Are 🤔 the World's Highest Paid Models in 2017?"
+title: "Who Are the World's Highest Paid Models in 2017?"
 description: "Kendall Jenner; Gisele Bundchen; Chrissy Teigen; Adriana Lima; Gigi Hadid"
 url: "https://celebs.allwomenstalk.com/who-are-the-worlds-highest-paid-models-in/"
 category: "celebs"
 last_updated: "2026-12-15"
 ---
 
-# Who Are 🤔 the World's Highest Paid Models in 2017?
+# Who Are the World's Highest Paid Models in 2017?
 
 Forbes has released its list of the **world’s highest paid models 2017**.
 

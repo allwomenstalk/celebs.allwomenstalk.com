@@ -1,12 +1,12 @@
 ---
-title: "Hunk Alert : 3 Surprising Facts to Know about Sam Heughan ⭐️ ..."
+title: "Hunk Alert : 3 Surprising Facts to Know about Sam Heughan ..."
 description: "He Fell into Acting by Complete Accident; He Sometimes Feels like a Beatle; He is a Geek"
 url: "https://celebs.allwomenstalk.com/facts-about-sam-heughan/"
 category: "celebs"
 last_updated: "2026-12-15"
 ---
 
-# Hunk Alert : 3 Surprising Facts to Know about Sam Heughan ⭐️ ...
+# Hunk Alert : 3 Surprising Facts to Know about Sam Heughan ...
 
 If you're a fan of Outlander, you'll be interested in these **facts about Sam Heughan**.
 

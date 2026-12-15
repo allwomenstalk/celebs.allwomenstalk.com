@@ -1,12 +1,12 @@
 ---
-title: "5 Brilliant Quotes from Marilyn Monroe ⭐️ about Life ..."
+title: "5 Brilliant Quotes from Marilyn Monroe about Life ..."
 description: "“Fear is Stupid. so Are Regrets.”; “if It Doesn’t Fit, It’s Ugly Anyway.”; “I Restore Myself when I’m Alone.”"
 url: "https://celebs.allwomenstalk.com/quotes-from-marilyn-monroe/"
 category: "celebs"
 last_updated: "2026-12-15"
 ---
 
-# 5 Brilliant Quotes from Marilyn Monroe ⭐️ about Life ...
+# 5 Brilliant Quotes from Marilyn Monroe about Life ...
 
 **Quotes from Marilyn Monroe** should be a part of any girl's life. We can all take some useful advice from Marilyn. Being the elegant, sassy, wise and witty woman she was, she definitely had some good quotes in her lifetime.
 

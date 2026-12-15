@@ -1,5 +1,5 @@
 ---
-title: "Celebs ⭐️ Born in February (Part 3 of 4) ..."
+title: "Celebs Born in February (Part 3 of 4) ..."
 description: "Chris Farley (Feb. 15); Elizabeth Olsen (Feb. 16); Joseph Gordon-Levitt (Feb. 17); John Travolta (Feb. 18); Benicio Del Toro (Feb. 19)"
 url: "https://celebs.allwomenstalk.com/celebrities-born-in-february-3/"
 category: "celebs"

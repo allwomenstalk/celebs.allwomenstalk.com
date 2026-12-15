@@ -1,12 +1,12 @@
 ---
-title: "Are 🤔 Celebrities Being Mind Controlled ?"
+title: "Are Celebrities Being Mind Controlled ?"
 description: "Do you ever wonder, are celebrities being mind controlled ? OK so apparently some people believe that celebrities are being mind controlled. No one can argue…"
 url: "https://celebs.allwomenstalk.com/are-celebrities-being-mind-controlled/"
 category: "celebs"
 last_updated: "2026-12-15"
 ---
 
-# Are 🤔 Celebrities Being Mind Controlled ?
+# Are Celebrities Being Mind Controlled ?
 
 Do you ever wonder, **are celebrities being mind controlled**? OK so apparently some people believe that celebrities are being mind controlled. No one can argue that celebrities do act quite strangely on occasion. There are plenty of explanations for strange behaviour that could be offered up - psychological challenges, anxiety, depression, use of drugs - both illegal and prescription, or alcohol abuse.
 

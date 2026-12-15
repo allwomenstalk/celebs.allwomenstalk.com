@@ -1,5 +1,5 @@
 ---
-title: "Celebrities ⭐️ Born in February (Part 4 of 4) ..."
+title: "Celebrities Born in February (Part 4 of 4) ..."
 description: "Drew Barrymore (Feb. 22); Emily Blunt (Feb. 23); Billy Zane (Feb. 24); Sean Astin (Feb. 25); James Wan (Feb. 26)"
 url: "https://celebs.allwomenstalk.com/celebrities-born-in-february-4/"
 category: "celebs"

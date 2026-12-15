@@ -1,5 +1,5 @@
 ---
-title: "Hunk 🤤 Alert : 6 Mind-Blowing Facts about Aidan Turner ..."
+title: "Hunk Alert : 6 Mind-Blowing Facts about Aidan Turner ..."
 description: "Aidan Worked as a Tradesman; Aidan Has Two Tattoos; Aidan Has an Adorable Nickname; Aidan’s First Acting Project Was Less than Glamorous"
 url: "https://celebs.allwomenstalk.com/facts-about-aidan-turner/"
 category: "celebs"

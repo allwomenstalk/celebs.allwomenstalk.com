@@ -1,5 +1,5 @@
 ---
-title: "Taylor Swift is the Top-Earning Celeb of 2016 – Guess Who else Made the List 🤔?"
+title: "Taylor Swift is the Top-Earning Celeb of 2016 – Guess Who else Made the List?"
 description: "Taylor Swift; One Direction; James Patterson; Dr. Phil; Cristiano Ronaldo"
 url: "https://celebs.allwomenstalk.com/taylor-swift-is-the-top-earning-celeb-of-guess-who-else-made-the-list/"
 category: "celebs"

@@ -1,12 +1,12 @@
 ---
-title: "Top 22 Men to Drool over 🤤 under the Age of 30 You Want to See ..."
+title: "Top 22 Men to Drool over under the Age of 30 You Want to See ..."
 description: "Liam Hemsworth, 25; Colton Haynes, 26; Tyler Hoechlin, 29; Nicholas Hoult, 25; Zac Efron, 27"
 url: "https://celebs.allwomenstalk.com/top-men-to-drool-over-under-the-age-of-30-you-want-to-see/"
 category: "celebs"
 last_updated: "2026-12-15"
 ---
 
-# Top 22 Men to Drool over 🤤 under the Age of 30 You Want to See ...
+# Top 22 Men to Drool over under the Age of 30 You Want to See ...
 
 We know that there are many, many **hot male celebrities under 30**, but can we all agree on who they are?! Here are 22 of the hottest celebs under 30, many of which we all know and love, according to Girlterest.com! Who do you think are the hottest male celebs to grace this list? Let us know!
 

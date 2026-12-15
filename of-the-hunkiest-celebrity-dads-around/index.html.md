@@ -1,12 +1,12 @@
 ---
-title: "30 of the Hunkiest Celebrity Dads ‍‍ ..."
+title: "30 of the Hunkiest Celebrity Dads ..."
 description: "Ryan Reynolds; David Beckham; John Legend; Chris Hemsworth; Louis Tomlinson"
 url: "https://celebs.allwomenstalk.com/of-the-hunkiest-celebrity-dads-around/"
 category: "celebs"
 last_updated: "2026-12-15"
 ---
 
-# 30 of the Hunkiest Celebrity Dads ‍‍ ...
+# 30 of the Hunkiest Celebrity Dads ...
 
 Where there are adorable celebrity children, there are hunky **celebrity dads**. These dads made the list because they're always seen out and about with their kids and let's be real, nothing's more attractive than a family man! Am I right, ladies? Here's a look at some hunky **celebrity dads** to celebrate Father's Day:
 
