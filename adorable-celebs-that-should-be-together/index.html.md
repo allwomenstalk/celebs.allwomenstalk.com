@@ -3,7 +3,7 @@ title: "9 Adorable Celebs That Should Be Together ..."
 description: "Chris Colfer & Darren Criss; Emma Stone & Jake Gyllenhaal; Ellen Page & Michael Cera; Ryan Gosling & Rachael McAdams; Mila Kunis & Justin Timberlake"
 url: "https://celebs.allwomenstalk.com/adorable-celebs-that-should-be-together/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 9 Adorable Celebs That Should Be Together ...
@@ -72,14 +72,14 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/23079055)
 
 - [funny quotes celebrities](https://celebs.allwomenstalk.com/stupidest-quotes-celebrities-have-blurted-out/)
 - [is nick cage a good actor](https://movies.allwomenstalk.com/worst-actors-of-our-time/)
-- [what celebrity named their kid pillow](https://celebs.allwomenstalk.com/off-the-wall-celebrity-baby-names/)
-- [best mugshots ever](https://celebs.allwomenstalk.com/top-celebrity-mug-shots/)
-- [disney fairytale weddings divorce](https://wedding.allwomenstalk.com/celeb-brides-youd-love-to-see-walk-down-the-aisle/)
-- [7 Sexy Leading Men from Britain ...](https://movies.allwomenstalk.com/sexy-leading-men-from-britain/)
 - [embarrassing moments celebrities](https://celebs.allwomenstalk.com/most-embarrassing-celeb-moments-youve-got-to-hear-about/)
 - [celebrity holiday cards](https://allwomenstalk.com/celebrity-holiday-cards-pick-your-favorite/)
+- [best mugshots ever](https://celebs.allwomenstalk.com/top-celebrity-mug-shots/)
+- [7 Sexy Leading Men from Britain ...](https://movies.allwomenstalk.com/sexy-leading-men-from-britain/)
+- [disney fairytale weddings divorce](https://wedding.allwomenstalk.com/celeb-brides-youd-love-to-see-walk-down-the-aisle/)
 - [good hearted celebrities](https://celebs.allwomenstalk.com/nicest-celebrities-who-have-a-heart-of-gold/)
 - [hot peopel](https://allwomenstalk.com/guess-who-the-sexiest-men-celebrities-are/)
+- [what celebrity named their kid pillow](https://celebs.allwomenstalk.com/off-the-wall-celebrity-baby-names/)
 - [19 Adorable Celebrity Moms ...](https://allwomenstalk.com/19-adorable-celebrity-moms/)
 - [7 Celebrity Dream Couples ...](https://allwomenstalk.com/7-celebrity-dream-couples/)
 

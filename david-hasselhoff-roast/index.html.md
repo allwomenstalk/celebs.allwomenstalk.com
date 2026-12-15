@@ -3,7 +3,7 @@ title: "43 Photos of David Hasselhoff Roast ..."
 description: "Comedy Central Roast of David Hasselhoff. Sony Studios, Culver City, CA. August 1, 2010. They were plenty of ladies present on David's special day. Scroll…"
 url: "https://celebs.allwomenstalk.com/david-hasselhoff-roast/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 43 Photos of David Hasselhoff Roast ...
@@ -131,16 +131,16 @@ Does that effigy freak you out too?
 
 ## Related Posts
 
-- [why are hollywood actors on strike](https://celebs.allwomenstalk.com/25-most-messed-up-celebrities/)
-- [older actress blonde hair](https://celebs.allwomenstalk.com/25-hottest-blonde-celebrities/)
-- [best looking moms](https://celebs.allwomenstalk.com/25-hottest-celebrity-moms/)
-- [fashionable celebrities](https://celebs.allwomenstalk.com/fashionable-celebrities-to-watch-in/)
-- [hot supermodels](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
 - [child stars who aged badly](https://celebs.allwomenstalk.com/celebrities-that-look-older-than-their-true-age/)
-- [adopted people](https://celebs.allwomenstalk.com/10-famous-people-who-were-adopted/)
-- [are celebrities overpaid](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
+- [older actress blonde hair](https://celebs.allwomenstalk.com/25-hottest-blonde-celebrities/)
+- [hot supermodels](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
+- [why are hollywood actors on strike](https://celebs.allwomenstalk.com/25-most-messed-up-celebrities/)
+- [best looking moms](https://celebs.allwomenstalk.com/25-hottest-celebrity-moms/)
 - [celebrities to follow on twitter](https://celebs.allwomenstalk.com/celebs-to-follow-on-twitter/)
+- [fashionable celebrities](https://celebs.allwomenstalk.com/fashionable-celebrities-to-watch-in/)
 - [7 Recent Celebrity Breakups ...](https://celebs.allwomenstalk.com/recent-celebrity-breakups/)
+- [are celebrities overpaid](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
+- [adopted people](https://celebs.allwomenstalk.com/10-famous-people-who-were-adopted/)
 - [59 Photos of 45th Annual Academy of Country Music ...](https://celebs.allwomenstalk.com/45th-annual-academy-of-country-music-awards/)
 - [39 Photos of Season 7 Premiere of "Entourage" ...](https://celebs.allwomenstalk.com/season-7-premiere-of-entourage/)
 

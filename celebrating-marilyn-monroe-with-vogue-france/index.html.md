@@ -3,7 +3,7 @@ title: "What Really Happened Behind-the-Scenes with Marilyn Monroe"
 description: "The Iconic Pink Satin Dress; Behind-the-Scenes Magic; Embracing Her Playful Side; The Timeless Red Dress; Relaxed Yet Glamorous"
 url: "https://celebs.allwomenstalk.com/celebrating-marilyn-monroe-with-vogue-france/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # What Really Happened Behind\-the\-Scenes with Marilyn Monroe

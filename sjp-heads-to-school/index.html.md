@@ -3,7 +3,7 @@ title: "4 Photos of SJP Heads to School ..."
 description: "Sarah Jessica Parker takes son James Wilkie (b. October 28, 2002) to school City: New York"
 url: "https://celebs.allwomenstalk.com/sjp-heads-to-school/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 4 Photos of SJP Heads to School ...
@@ -21,16 +21,16 @@ City: [New York](https://celebs.allwomenstalk.com/tag/new-york/)
 
 ## Related Posts
 
-- [kanye and kim music video](https://celebs.allwomenstalk.com/kim-kardashian-makes-a-video-with-kanye-west/)
-- [rihanna toned](https://celebs.allwomenstalk.com/rihannas-toned-legs/)
+- [mtv hot](https://celebs.allwomenstalk.com/mtv-emas-hot-hostess-eva-longoria/)
+- [hayden panettiere alpha and omega](https://celebs.allwomenstalk.com/hayden-panettiere-smiley-at-radio-1/)
 - [christina aguilera kids](https://celebs.allwomenstalk.com/christina-takes-max-shopping/)
 - [penn badgely height](https://celebs.allwomenstalk.com/blake-and-penn-still-friends/)
-- [colleen locklear](https://celebs.allwomenstalk.com/heather-locklear-takes-sis-shopping/)
 - [katy naughty](https://celebs.allwomenstalk.com/katy-perry-to-get-naughty-with-ted-mosby/)
+- [colleen locklear](https://celebs.allwomenstalk.com/heather-locklear-takes-sis-shopping/)
+- [rihanna toned](https://celebs.allwomenstalk.com/rihannas-toned-legs/)
 - [4 Photos of Lilly Allen's Growing Belly ...](https://celebs.allwomenstalk.com/lilly-allens-growing-belly/)
+- [kanye and kim music video](https://celebs.allwomenstalk.com/kim-kardashian-makes-a-video-with-kanye-west/)
 - [katy perry snow white](https://celebs.allwomenstalk.com/katy-perry-channels-the-roaring-20s-for-ghd/)
-- [hayden panettiere alpha and omega](https://celebs.allwomenstalk.com/hayden-panettiere-smiley-at-radio-1/)
-- [mtv hot](https://celebs.allwomenstalk.com/mtv-emas-hot-hostess-eva-longoria/)
 - [6 Beautiful Bridal Shoes for Kate Middleton ...](https://wedding.allwomenstalk.com/beautiful-bridal-shoes-for-kate-middleton/)
 - [6 Beautiful Green Givenchy High Heels ...](https://shoes.allwomenstalk.com/beautiful-green-givenchy-high-heels/)
 

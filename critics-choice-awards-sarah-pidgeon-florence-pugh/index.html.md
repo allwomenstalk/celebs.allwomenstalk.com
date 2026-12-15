@@ -3,7 +3,7 @@ title: "Sarah Pidgeon, Florence Pugh and the Women to Watch at the Critics Choic
 description: "The December 4 nominations give you an awards-season watchlist and another reason to revisit Carolyn Bessette-Kennedy’s pared-back style."
 url: "https://celebs.allwomenstalk.com/critics-choice-awards-sarah-pidgeon-florence-pugh/"
 category: "celebs"
-last_updated: "2026-12-06"
+last_updated: "2026-12-15"
 ---
 
 # Sarah Pidgeon, Florence Pugh and the Women to Watch at the Critics Choice Awards

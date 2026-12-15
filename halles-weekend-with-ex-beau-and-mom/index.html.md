@@ -3,7 +3,7 @@ title: "Halle's Weekend with Ex, Beau and Mom!?"
 description: "Halle Berry seems to be having fun being back in Los Angeles. She spent a happy weekend with her current beau and Dark Tide co-star Olivier Martiez, her ex…"
 url: "https://celebs.allwomenstalk.com/halles-weekend-with-ex-beau-and-mom/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # Halle's Weekend with Ex, Beau and Mom!?
@@ -28,16 +28,16 @@ What do you think of this hot pair?
 
 ## Related Posts
 
-- [Courteney Proud of David for Checking into Rehab.....](https://celebs.allwomenstalk.com/courteney-proud-of-david-for-checking-into-rehab/)
 - [taylor momsen 2005](https://celebs.allwomenstalk.com/taylor-momsen-on-an-indefinite-break/)
-- [take a risk chris brown](https://celebs.allwomenstalk.com/chris-brown-to-collaborate-with-justin-bieber/)
-- [Howard K Stern Freed by the Law ...](https://celebs.allwomenstalk.com/howard-k-stern-freed-by-the-law/)
-- [Kyle Richards Not Sure about Being a Housewife…](https://celebs.allwomenstalk.com/kyle-richards-not-sure-about-being-a-housewife/)
-- [1923 kevin spacey](https://celebs.allwomenstalk.com/kevin-spacey-its-gossip-bottom-line/)
-- [camille grammer daughter](https://celebs.allwomenstalk.com/kelsey-grammers-daughter-wont-be-part-of-the-nuptials/)
 - [r patz](https://celebs.allwomenstalk.com/kristen-sucks-the-blood-out-of-r-patz/)
-- [claire miley](https://celebs.allwomenstalk.com/miley-sorry-for-not-being-a-better-role-model/)
+- [1923 kevin spacey](https://celebs.allwomenstalk.com/kevin-spacey-its-gossip-bottom-line/)
+- [Howard K Stern Freed by the Law ...](https://celebs.allwomenstalk.com/howard-k-stern-freed-by-the-law/)
 - [daughter wedgie](https://celebs.allwomenstalk.com/mark-wahlberg-to-give-bieber-a-wedgie/)
+- [claire miley](https://celebs.allwomenstalk.com/miley-sorry-for-not-being-a-better-role-model/)
+- [camille grammer daughter](https://celebs.allwomenstalk.com/kelsey-grammers-daughter-wont-be-part-of-the-nuptials/)
+- [take a risk chris brown](https://celebs.allwomenstalk.com/chris-brown-to-collaborate-with-justin-bieber/)
+- [Kyle Richards Not Sure about Being a Housewife…](https://celebs.allwomenstalk.com/kyle-richards-not-sure-about-being-a-housewife/)
+- [Courteney Proud of David for Checking into Rehab.....](https://celebs.allwomenstalk.com/courteney-proud-of-david-for-checking-into-rehab/)
 - [Lepaparazzi News Update: Has Jessica Simpson Found...](https://allwomenstalk.com/lepaparazzi-news-update-has-jessica-simpson-found-a-new-beau/)
 - [Gisele - Stepmom?](https://allwomenstalk.com/gisele-stepmom/)
 

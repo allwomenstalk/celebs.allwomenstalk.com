@@ -3,7 +3,7 @@ title: "Justin Timberlake’s Apple TV Documentary Revisits Britney Spears, Jane
 description: "Fisher Stevens’s four-part series opens December 11 with two episodes. Janet Jackson participates, and advance reporting gives a clearer picture of how the series treats her and Spears."
 url: "https://celebs.allwomenstalk.com/justin-timberlake-documentary-apple-tv/"
 category: "celebs"
-last_updated: "2026-12-11"
+last_updated: "2026-12-15"
 ---
 
 # Justin Timberlake’s Apple TV Documentary Revisits Britney Spears, Janet Jackson and His Arrest

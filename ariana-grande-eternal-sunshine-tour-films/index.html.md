@@ -3,7 +3,7 @@ title: "How to watch Ariana Grande’s Eternal Sunshine Tour film and documentar
 description: "Peacock released the rehearsal documentary Friday and the concert film Saturday. The 23-song live set gives fans a third way to revisit the tour."
 url: "https://celebs.allwomenstalk.com/ariana-grande-eternal-sunshine-tour-films/"
 category: "celebs"
-last_updated: "2026-12-13"
+last_updated: "2026-12-15"
 ---
 
 # How to watch Ariana Grande’s Eternal Sunshine Tour film and documentary

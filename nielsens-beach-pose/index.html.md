@@ -3,7 +3,7 @@ title: "14 Photos of Nielsen's Beach Pose ..."
 description: "Brigitte Nielsen and husband, Mattia Dessi soak up the sun, pose for photos and shower each other with kisses while vacationing at Club 55 with their dogs…"
 url: "https://celebs.allwomenstalk.com/nielsens-beach-pose/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 14 Photos of Nielsen's Beach Pose ...
@@ -41,16 +41,16 @@ City: [Saint-Tropez](https://celebs.allwomenstalk.com/tag/saint-tropez/)
 
 ## Related Posts
 
-- [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
-- [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
-- [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
-- [season 9 winner american idol](https://celebs.allwomenstalk.com/american-idol-finale-arrivals/)
-- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
-- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
-- [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
-- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
 - [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
+- [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
 - [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
+- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
+- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
+- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
+- [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
+- [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
+- [season 9 winner american idol](https://celebs.allwomenstalk.com/american-idol-finale-arrivals/)
+- [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
 - [14 Photos of 2010 National Movie Awards ...](https://celebs.allwomenstalk.com/national-movie-awards/)
 - [38 Photos of CBS Summer Press Tour Party ...](https://celebs.allwomenstalk.com/cbs-summer-press-tour-party/)
 

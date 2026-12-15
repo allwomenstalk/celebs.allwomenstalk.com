@@ -3,7 +3,7 @@ title: "Kirsten Dunst Bikini Body: Celebrating Her Iconic Beach Looks & Confiden
 description: "Actress Kirsten Dunst shows off her bikini body at the Eden Roc Hotel at Cap d'Antibes . I'm not a fan and I'm by no means the right person to be judging…"
 url: "https://celebs.allwomenstalk.com/dunsts-bikini-body/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # Kirsten Dunst Bikini Body: Celebrating Her Iconic Beach Looks & Confidence
@@ -42,16 +42,16 @@ Are all of you bikini ready and fabulous? Taking time for self-care and finding 
 
 ## Related Posts
 
-- [barefoot celebs](https://celebs.allwomenstalk.com/naomis-barefoot-chase/)
-- [paris hilton soles](https://celebs.allwomenstalk.com/paris-gets-a-lift/)
-- [nicole mitchell murphy children](https://celebs.allwomenstalk.com/the-karate-kid-premiere/)
+- [renee zellweger calves](https://celebs.allwomenstalk.com/renee-goes-for-a-run/)
+- [peyton list short hair](https://celebs.allwomenstalk.com/ginnifer-and-peyton-head-to-work/)
 - [amy carlson bikini](https://celebs.allwomenstalk.com/amy-carlson-balloons/)
 - [luke bracey and leighton meester](https://celebs.allwomenstalk.com/leightons-steamy-kiss/)
-- [amy poehler pregnant?](https://celebs.allwomenstalk.com/pregnant-poehler-gets-groceries/)
-- [kimberly wyatt legs](https://celebs.allwomenstalk.com/wyatts-short-shorts/)
-- [peyton list short hair](https://celebs.allwomenstalk.com/ginnifer-and-peyton-head-to-work/)
 - [megan fox in her 20s](https://celebs.allwomenstalk.com/megan-fox-and-her-pink-underwear/)
-- [renee zellweger calves](https://celebs.allwomenstalk.com/renee-goes-for-a-run/)
+- [nicole mitchell murphy children](https://celebs.allwomenstalk.com/the-karate-kid-premiere/)
+- [barefoot celebs](https://celebs.allwomenstalk.com/naomis-barefoot-chase/)
+- [kimberly wyatt legs](https://celebs.allwomenstalk.com/wyatts-short-shorts/)
+- [amy poehler pregnant?](https://celebs.allwomenstalk.com/pregnant-poehler-gets-groceries/)
+- [paris hilton soles](https://celebs.allwomenstalk.com/paris-gets-a-lift/)
 - [Does Serena Williams Have a Hot Body?](https://celebs.allwomenstalk.com/serenas-day-at-the-beach/)
 - [Kourtney Kardashian's Nude Look- Hot or Not?](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)
 

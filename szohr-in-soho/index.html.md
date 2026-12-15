@@ -3,7 +3,7 @@ title: "4 Photos of Jessica Szohr in Soho ..."
 description: "Gossip Girl Jessica Szohr goes for a walk in busy SoHo with her pal. Love the ripped jeans and the denim jacket! She's so so pretty isn't she? And this with…"
 url: "https://celebs.allwomenstalk.com/szohr-in-soho/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 4 Photos of Jessica Szohr in Soho ...
@@ -22,16 +22,16 @@ She's so so pretty isn't she? And this with little to no makeup!
 
 ## Related Posts
 
-- [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
-- [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
-- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
-- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
-- [brigitte nielsen height in feet](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
-- [entourage series 7](https://celebs.allwomenstalk.com/season-7-premiere-of-entourage/)
-- [3 Photos of McConaughey in a Shirt and Tie ...](https://celebs.allwomenstalk.com/mcconaughey-in-a-shirt-and-tie/)
-- [6 Photos of Holmes and Her Girls ...](https://celebs.allwomenstalk.com/holmes-and-her-girls/)
 - [shakira hottest](https://celebs.allwomenstalk.com/shakira-stretches-it-out/)
+- [6 Photos of Holmes and Her Girls ...](https://celebs.allwomenstalk.com/holmes-and-her-girls/)
+- [brigitte nielsen height in feet](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
+- [3 Photos of McConaughey in a Shirt and Tie ...](https://celebs.allwomenstalk.com/mcconaughey-in-a-shirt-and-tie/)
 - [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
+- [entourage series 7](https://celebs.allwomenstalk.com/season-7-premiere-of-entourage/)
+- [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
+- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
+- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
+- [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
 - [4 Stylish White Alexander Wang High Heels ...](https://shoes.allwomenstalk.com/stylish-white-alexander-wang-high-heels/)
 - [5 Gorgeous Red Jason Wu High Heels ...](https://shoes.allwomenstalk.com/gorgeous-red-jason-wu-high-heels/)
 

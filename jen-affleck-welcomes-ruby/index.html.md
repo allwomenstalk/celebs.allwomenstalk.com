@@ -3,7 +3,7 @@ title: "Jen Affleck Announces Baby Ruby’s Arrival After Filing for Divorce"
 description: "The Secret Lives of Mormon Wives star shared the news on December 6. The birth announcement and the divorce filing tell different parts of the story."
 url: "https://celebs.allwomenstalk.com/jen-affleck-welcomes-ruby/"
 category: "celebs"
-last_updated: "2026-12-07"
+last_updated: "2026-12-15"
 ---
 
 # Jen Affleck Announces Baby Ruby’s Arrival After Filing for Divorce

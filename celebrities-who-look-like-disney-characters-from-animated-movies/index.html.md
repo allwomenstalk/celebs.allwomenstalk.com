@@ -3,7 +3,7 @@ title: "7 Celebrities Who Look like Disney Characters from Animated Movies ..."
 description: "Megan Fox as the Evil Queen in \"Snow White and the Seven Dwarfs\"; Jake Gyllenhaal as Flynn Rider in \"Tangled\"; Dove Cameron as Rapunzel in \"Tangled\""
 url: "https://celebs.allwomenstalk.com/celebrities-who-look-like-disney-characters-from-animated-movies/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 7 Celebrities Who Look like Disney Characters from Animated Movies ...
@@ -56,16 +56,16 @@ These celebrities who look like Disney characters don't just resemble the cartoo
 
 ## Related Posts
 
-- [movies actors regret](https://movies.allwomenstalk.com/actors-who-regret-their-roles/)
 - [prom queen the homecoming](https://celebs.allwomenstalk.com/celebrities-who-were-homecoming-queens/)
 - [celebrities then and now how they've changed](https://celebs.allwomenstalk.com/celebrities-who-changed-their-lives-drastically/)
-- [harry potter cast where are they now](https://movies.allwomenstalk.com/harry-potter-cast-members-and-where-they-are-now/)
-- [celebrity ad campaigns](https://fashion.allwomenstalk.com/amazing-celebrity-ad-campaigns-that-we-love/)
-- [j law face](https://celebs.allwomenstalk.com/j-law-moments-that-left-us-in-total-awe/)
 - [jessica lucas body](https://celebs.allwomenstalk.com/ridiculously-talented-canadian-stars-to-watch-out-for/)
-- [celebrities who are also artists](https://celebs.allwomenstalk.com/celebrities-who-are-also-artists/)
-- [celebrities with the best hair](https://celebs.allwomenstalk.com/gorgeous-celebrities-with-the-best-hair/)
+- [j law face](https://celebs.allwomenstalk.com/j-law-moments-that-left-us-in-total-awe/)
+- [celebrity ad campaigns](https://fashion.allwomenstalk.com/amazing-celebrity-ad-campaigns-that-we-love/)
+- [harry potter cast where are they now](https://movies.allwomenstalk.com/harry-potter-cast-members-and-where-they-are-now/)
 - [one tree hill kenzie dalton](https://movies.allwomenstalk.com/one-tree-hill-stars-and-where-they-are-now/)
+- [celebrities with the best hair](https://celebs.allwomenstalk.com/gorgeous-celebrities-with-the-best-hair/)
+- [movies actors regret](https://movies.allwomenstalk.com/actors-who-regret-their-roles/)
+- [celebrities who are also artists](https://celebs.allwomenstalk.com/celebrities-who-are-also-artists/)
 - [7 Popular Animals in the Movies ...](https://movies.allwomenstalk.com/7-popular-animals-in-the-movies/)
 - [7 Strong and Inspiring Female Characters from Movi...](https://movies.allwomenstalk.com/7-strong-and-inspiring-female-characters-from-movies/)
 

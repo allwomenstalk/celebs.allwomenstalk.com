@@ -3,7 +3,7 @@ title: "7 Photos of Gainsbourg's Revealing Swim ..."
 description: "Actress Charlotte Gainsbourg wears a revealing red bathing suit as she swims at the Eden Roc hotel. City: Cap d'Antibes"
 url: "https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # 7 Photos of Gainsbourg's Revealing Swim ...
@@ -27,16 +27,16 @@ City: [Cap d'Antibes](https://celebs.allwomenstalk.com/tag/cap-d%27antibes/)
 
 ## Related Posts
 
-- [jonah hex makeup](https://celebs.allwomenstalk.com/premiere-of-jonah-hex/)
-- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
-- [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
-- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
 - [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
-- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
 - [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
-- [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
 - [season 9 winner american idol](https://celebs.allwomenstalk.com/american-idol-finale-arrivals/)
+- [jonah hex makeup](https://celebs.allwomenstalk.com/premiere-of-jonah-hex/)
+- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
+- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
+- [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
 - [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
+- [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
+- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
 - [14 Photos of Nielsen's Beach Pose ...](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
 - [7 Photos of Rihanna's Toned Legs ...](https://celebs.allwomenstalk.com/rihannas-toned-legs/)
 

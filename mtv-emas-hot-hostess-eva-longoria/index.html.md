@@ -3,7 +3,7 @@ title: "MTV EMAs' Hot Hostess - Eva Longoria ..."
 description: "Eva Longoria had a busy busy night as the MTV EMA hostess. Though it wasn't easy taking over from Katy Perry, Eva managed to make the night her own. To start…"
 url: "https://celebs.allwomenstalk.com/mtv-emas-hot-hostess-eva-longoria/"
 category: "celebs"
-last_updated: "2026-11-13"
+last_updated: "2026-12-15"
 ---
 
 # MTV EMAs' Hot Hostess \- Eva Longoria ...
@@ -44,15 +44,15 @@ On stage with Katy Perry
 
 ## Related Posts
 
-- [4 Photos of Lilly Allen's Growing Belly ...](https://celebs.allwomenstalk.com/lilly-allens-growing-belly/)
-- [katy naughty](https://celebs.allwomenstalk.com/katy-perry-to-get-naughty-with-ted-mosby/)
-- [christina aguilera kids](https://celebs.allwomenstalk.com/christina-takes-max-shopping/)
-- [kanye and kim music video](https://celebs.allwomenstalk.com/kim-kardashian-makes-a-video-with-kanye-west/)
-- [Angelina Reveals Her Latest Talent…](https://celebs.allwomenstalk.com/angelina-reveals-her-latest-talent/)
-- [colleen locklear](https://celebs.allwomenstalk.com/heather-locklear-takes-sis-shopping/)
 - [Justin the New Man in Olivia’s Life…](https://celebs.allwomenstalk.com/justin-the-new-man-in-olivias-life/)
-- [penn badgely height](https://celebs.allwomenstalk.com/blake-and-penn-still-friends/)
 - [kristen stewart](https://celebs.allwomenstalk.com/kristen-stewart-gets-edgy-for-vogue-italia/)
+- [Angelina Reveals Her Latest Talent…](https://celebs.allwomenstalk.com/angelina-reveals-her-latest-talent/)
+- [christina aguilera kids](https://celebs.allwomenstalk.com/christina-takes-max-shopping/)
+- [4 Photos of Lilly Allen's Growing Belly ...](https://celebs.allwomenstalk.com/lilly-allens-growing-belly/)
+- [colleen locklear](https://celebs.allwomenstalk.com/heather-locklear-takes-sis-shopping/)
+- [penn badgely height](https://celebs.allwomenstalk.com/blake-and-penn-still-friends/)
+- [kanye and kim music video](https://celebs.allwomenstalk.com/kim-kardashian-makes-a-video-with-kanye-west/)
+- [katy naughty](https://celebs.allwomenstalk.com/katy-perry-to-get-naughty-with-ted-mosby/)
 - [katy perry snow white](https://celebs.allwomenstalk.com/katy-perry-channels-the-roaring-20s-for-ghd/)
 - [81 Photos of 2010 MTV Movie Awards ...](https://celebs.allwomenstalk.com/mtv-movie-awards/)
 - [2010 Hollywood Style Awards ...](https://celebs.allwomenstalk.com/hollywood-style-awards/)

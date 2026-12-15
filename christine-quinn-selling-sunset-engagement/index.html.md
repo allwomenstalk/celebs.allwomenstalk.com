@@ -3,7 +3,7 @@ title: "Christine Quinn Got Engaged on Selling Sunset Before Her Divorce Was Fin
 description: "The season ten finale separates two milestones that can arrive on very different timelines. Spoilers ahead."
 url: "https://celebs.allwomenstalk.com/christine-quinn-selling-sunset-engagement/"
 category: "celebs"
-last_updated: "2026-12-06"
+last_updated: "2026-12-15"
 ---
 
 # Christine Quinn Got Engaged on Selling Sunset Before Her Divorce Was Final
