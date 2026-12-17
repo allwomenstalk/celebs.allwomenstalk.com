@@ -3,7 +3,7 @@ title: "5 Top Bizarre Celebrity Diets..."
 description: "The Baby Food Diet...; The Grapefruit Diet...; The Cookie Diet...; Master Cleanse...; Raw Veggie Diet..."
 url: "https://celebs.allwomenstalk.com/top-bizarre-celebrity-diets/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 5 Top Bizarre Celebrity Diets...
@@ -40,16 +40,16 @@ Bella has been beauty blogging since her university days,now writing for [cosmet
 
 ## Related Posts
 
-- [is mario lopez still married](https://celebs.allwomenstalk.com/extremely-short-celebrity-marriages/)
-- [famous people who smoke weed](https://celebs.allwomenstalk.com/celebrities-who-smoke-weed/)
-- [sexy men hollywood](https://celebs.allwomenstalk.com/hottest-men-in-hollywood/)
-- [series with hot male leads](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
-- [alpha male example](https://celebs.allwomenstalk.com/adorable-and-incredibly-gorgeous-alpha-males-in-hollywood/)
 - [men who look better with age](https://celebs.allwomenstalk.com/celebrity-men-that-look-better-with-age/)
+- [alpha male example](https://celebs.allwomenstalk.com/adorable-and-incredibly-gorgeous-alpha-males-in-hollywood/)
 - [7 Celebrities I Would like to Hang with ...](https://celebs.allwomenstalk.com/7-celebrities-i-would-like-to-hang-with/)
-- [celebrity sez tapes](https://celebs.allwomenstalk.com/most-infamous-celebrity-sex-tapes/)
-- [celebrities with body parts insured](https://celebs.allwomenstalk.com/top-celebrity-insured-body-parts/)
+- [sexy men hollywood](https://celebs.allwomenstalk.com/hottest-men-in-hollywood/)
+- [famous people who smoke weed](https://celebs.allwomenstalk.com/celebrities-who-smoke-weed/)
 - [celebritytrends](https://celebs.allwomenstalk.com/awfully-outrageous-celebrity-trends-i-hate/)
+- [celebrities with body parts insured](https://celebs.allwomenstalk.com/top-celebrity-insured-body-parts/)
+- [is mario lopez still married](https://celebs.allwomenstalk.com/extremely-short-celebrity-marriages/)
+- [series with hot male leads](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
+- [celebrity sez tapes](https://celebs.allwomenstalk.com/most-infamous-celebrity-sex-tapes/)
 - [10 Insane Celebrity Fad Diets ...](https://celebs.allwomenstalk.com/insane-celebrity-fad-diets/)
 - [10 Biggest Celebrity Weight Losers ...](https://allwomenstalk.com/10-biggest-celebrity-weight-losers/)
 

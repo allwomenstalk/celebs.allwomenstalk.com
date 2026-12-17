@@ -3,7 +3,7 @@ title: "15 Long Lasting Celebrity Marriages ..."
 description: "Sarah Jessica Parker and Matthew Broderick; Iman and David Bowie; Kevin Bacon and Kyra Sedgwick; Tom Hanks and Rita Wilson; Gwen Stefani and Gavin Rossdale"
 url: "https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 15 Long Lasting Celebrity Marriages ...
@@ -104,14 +104,14 @@ Long lasting celebrity marriages may not always make headlines, but whilst other
 
 ## Related Posts
 
-- [boys singer](https://celebs.allwomenstalk.com/hottest-male-singers/)
+- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/unlikely-celebrity-style-icons/)
 - [alanis morissette spouse](https://celebs.allwomenstalk.com/celebrity-couples-who-never-made-it-down-the-aisle/)
+- [gamer celebrities](https://lifestyle.allwomenstalk.com/celebrity-girl-gamers/)
+- [amandla stenberg as a kid](https://movies.allwomenstalk.com/up-and-coming-actresses-to-look-out-for/)
+- [sky ferreira michael jackson](https://lifestyle.allwomenstalk.com/music-stars-to-watch-in/)
+- [boys singer](https://celebs.allwomenstalk.com/hottest-male-singers/)
 - [gordon rasmsay](https://celebs.allwomenstalk.com/celebs-youre-ashamed-to-admit-you-have-a-crush-on/)
 - [trends started by celebrities](https://celebs.allwomenstalk.com/trends-started-by-celebrities/)
-- [gamer celebrities](https://lifestyle.allwomenstalk.com/celebrity-girl-gamers/)
-- [sky ferreira michael jackson](https://lifestyle.allwomenstalk.com/music-stars-to-watch-in/)
-- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/unlikely-celebrity-style-icons/)
-- [amandla stenberg as a kid](https://movies.allwomenstalk.com/up-and-coming-actresses-to-look-out-for/)
 - [male british actors in their 40s](https://celebs.allwomenstalk.com/sexiest-male-british-actors/)
 - [taurus celebrities male rappers](https://movies.allwomenstalk.com/rappers-turned-actors/)
 - [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)

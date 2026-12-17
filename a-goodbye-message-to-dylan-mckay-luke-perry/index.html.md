@@ -3,7 +3,7 @@ title: "A Goodbye Message to Dylan McKay (Luke Perry) ..."
 description: "On Beverly Hills 90210 - the hit show of the 90s, the audience were lucky enough to hear the answering machine message of resident hunk Dylan McKay. Played by…"
 url: "https://celebs.allwomenstalk.com/a-goodbye-message-to-dylan-mckay-luke-perry/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # A Goodbye Message to Dylan McKay \(Luke Perry\) ...
@@ -21,15 +21,15 @@ Luke Perry had swagger as Dylan, he modeled himself on James Dean. The hair, the
 ## Related Posts
 
 - [game of thrones arts](https://movies.allwomenstalk.com/game-of-thrones-art/)
-- [Miroir, Miroir, on My Arm Â€¦](https://allwomenstalk.com/miroir-miroir-on-my-arm/)
-- [Blogdorf Goodman 101 ...](https://allwomenstalk.com/blogdorf-goodman-101/)
-- [This Monday's Picks ...](https://allwomenstalk.com/this-mondays-picks/)
-- [Eulogy for a Mother ...](https://allwomenstalk.com/eulogy-for-a-mother/)
 - [The Morning after ...](https://allwomenstalk.com/the-morning-after-in-my-bag/)
 - [mysterious love facts](https://love.allwomenstalk.com/love-moves-in-mysterious-ways/)
-- [60s spider-man memes](https://funny.allwomenstalk.com/spiderman-memes/)
 - [If Only Liberace Could Have Been Here ...](https://allwomenstalk.com/if-only-liberace-could-have-been-here/)
+- [This Monday's Picks ...](https://allwomenstalk.com/this-mondays-picks/)
+- [Eulogy for a Mother ...](https://allwomenstalk.com/eulogy-for-a-mother/)
+- [Miroir, Miroir, on My Arm Â€¦](https://allwomenstalk.com/miroir-miroir-on-my-arm/)
+- [Blogdorf Goodman 101 ...](https://allwomenstalk.com/blogdorf-goodman-101/)
 - [allwomentalk](https://allwomenstalk.com/legacy-of-lost-laundry-socks/)
+- [60s spider-man memes](https://funny.allwomenstalk.com/spiderman-memes/)
 - [Johnny Never to Marry Vanessa ...](https://celebs.allwomenstalk.com/johnny-never-to-marry-vanessa/)
 - [Saying Goodbye to Anna Nicole Smith](https://allwomenstalk.com/saying-goodbye-to-anna-nicole-smith/)
 

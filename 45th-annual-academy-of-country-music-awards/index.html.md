@@ -3,7 +3,7 @@ title: "59 Photos of 45th Annual Academy of Country Music Awards ..."
 description: "Here's something for all country music fans. Photos from the 45th Annual Academy of Country Music Awards held at MGM Grand Garden Arena, Las Vegas , NV. April…"
 url: "https://celebs.allwomenstalk.com/45th-annual-academy-of-country-music-awards/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 59 Photos of 45th Annual Academy of Country Music Awards ...
@@ -25,16 +25,16 @@ You know the drill. Pick your favorite celebrity!
 
 ## Related Posts
 
-- [Pick the Best and Worst Dressed at the "Clash of t...](https://celebs.allwomenstalk.com/clash-of-the-titans-premiere/)
+- [Pick Best Dressed at the "Kick-Ass" Premiere in L....](https://celebs.allwomenstalk.com/kick-ass-premiere/)
 - [blanca from sopranos](https://celebs.allwomenstalk.com/the-losers-premiere/)
 - [10 Photos of "Raavan" Premiere ...](https://celebs.allwomenstalk.com/raavan-premiere/)
 - [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-the-tree-premiere/)
 - [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-robin-hood-premiere/)
-- [jane march clash of the titans](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
+- [Pick the Best and Worst Dressed at the "Clash of t...](https://celebs.allwomenstalk.com/clash-of-the-titans-premiere/)
 - [33 Photos of the Met Costume Institute Gala ...](https://celebs.allwomenstalk.com/met-costume-gala/)
+- [jane march clash of the titans](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
 - [2010 mtv movie awards](https://celebs.allwomenstalk.com/mtv-movie-awards/)
 - [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-on-tour-premiere/)
-- [Pick Best Dressed at the "Kick-Ass" Premiere in L....](https://celebs.allwomenstalk.com/kick-ass-premiere/)
 - [27 Photos of 21st Annual GLAAD Media Awards ...](https://celebs.allwomenstalk.com/21st-annual-glaad-media-awards/)
 - [14 Photos of 2010 National Movie Awards ...](https://celebs.allwomenstalk.com/national-movie-awards/)
 

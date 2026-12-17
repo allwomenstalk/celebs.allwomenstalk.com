@@ -3,7 +3,7 @@ title: "The Creative Journey of Udayshanth Fernando Begins With..."
 description: "The Timeless Interiors of Udayshanth Fernando; Striking a Balance: Art and Craftsmanship; An Artistic Haven; Embracing Traditional Sri Lankan Design"
 url: "https://celebs.allwomenstalk.com/udayshanth-fernando-living-design-journey/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # The Creative Journey of Udayshanth Fernando Begins With...

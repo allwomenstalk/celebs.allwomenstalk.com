@@ -3,7 +3,7 @@ title: "29 Photos of Victoria's Secret \"What is Sexy?\" ..."
 description: "Check out photos from the Victoria's Secret 5th Annual \"What Is Sexy?\" List: Bombshell Edition event held at Drai's at West Hollywood, Los Angeles . May 11th…"
 url: "https://celebs.allwomenstalk.com/victorias-secret-what-is-sexy/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 29 Photos of Victoria's Secret "What is Sexy?" ...
@@ -94,16 +94,16 @@ Looks like a fun event with gorgeous women! Who's look did you like best?
 
 ## Related Posts
 
-- [wear liners](https://health.allwomenstalk.com/ways-to-use-a-panty-liner/)
-- [Corsets ...](https://allwomenstalk.com/corsets/)
 - [strap on strap off](https://allwomenstalk.com/strap-onstrap-off/)
+- [wear liners](https://health.allwomenstalk.com/ways-to-use-a-panty-liner/)
 - [bodymetrics](https://allwomenstalk.com/bodymetrics-a-quest-for-the-perfect-jean/)
-- [boobieday](https://allwomenstalk.com/its-a-boobie-dayim-a-huge-fan-of-burgers-i/)
 - [Figleaves Fixes up](https://allwomenstalk.com/figleaves-fixes-up/)
-- [figleaves free shipping](https://allwomenstalk.com/figleaves-a-rant/)
+- [look 10 pounds thinner bathing suit](https://allwomenstalk.com/humor-for-women-buying-bathing-suits/)
 - [Find the Right Bra ...](https://allwomenstalk.com/find-the-right-bra-2/)
 - [site:love.allwomenstalk.com](https://love.allwomenstalk.com/sexiest-lingerie-garments/)
-- [look 10 pounds thinner bathing suit](https://allwomenstalk.com/humor-for-women-buying-bathing-suits/)
+- [boobieday](https://allwomenstalk.com/its-a-boobie-dayim-a-huge-fan-of-burgers-i/)
+- [Corsets ...](https://allwomenstalk.com/corsets/)
+- [figleaves free shipping](https://allwomenstalk.com/figleaves-a-rant/)
 - [49 Photos of Taste of Beverly Hills ...](https://celebs.allwomenstalk.com/taste-of-beverly-hills/)
 - [25 Hottest Supermodels ...](https://celebs.allwomenstalk.com/25-hottest-supermodels/)
 

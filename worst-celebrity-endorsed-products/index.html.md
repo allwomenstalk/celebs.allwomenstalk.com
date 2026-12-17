@@ -3,7 +3,7 @@ title: "10 Worst Celebrity Endorsed Products ..."
 description: "The Kardashians and Quick Trim; The KISS Casket; Heidi Klum’s Fruit Flirtations; Paris Hilton’s Creativity Collection; Nelly’s Pimp Juice"
 url: "https://celebs.allwomenstalk.com/worst-celebrity-endorsed-products/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 10 Worst Celebrity Endorsed Products ...
@@ -76,16 +76,16 @@ Top Image Source: [weheartit.com](https://weheartit.com/entry/18041618)
 
 ## Related Posts
 
-- [celebrity holiday cards](https://allwomenstalk.com/celebrity-holiday-cards-pick-your-favorite/)
-- [embarrassing moments celebrities](https://celebs.allwomenstalk.com/most-embarrassing-celeb-moments-youve-got-to-hear-about/)
-- [disney fairytale weddings divorce](https://wedding.allwomenstalk.com/celeb-brides-youd-love-to-see-walk-down-the-aisle/)
-- [what celebrity named their kid pillow](https://celebs.allwomenstalk.com/off-the-wall-celebrity-baby-names/)
-- [jeannine russell age](https://celebs.allwomenstalk.com/celebs-with-killer-curves/)
-- [best mugshots ever](https://celebs.allwomenstalk.com/top-celebrity-mug-shots/)
 - [omar epps skirt](https://celebs.allwomenstalk.com/adorable-celebs-that-should-be-together/)
-- [is nick cage a good actor](https://movies.allwomenstalk.com/worst-actors-of-our-time/)
-- [funny quotes celebrities](https://celebs.allwomenstalk.com/stupidest-quotes-celebrities-have-blurted-out/)
+- [disney fairytale weddings divorce](https://wedding.allwomenstalk.com/celeb-brides-youd-love-to-see-walk-down-the-aisle/)
 - [good hearted celebrities](https://celebs.allwomenstalk.com/nicest-celebrities-who-have-a-heart-of-gold/)
+- [what celebrity named their kid pillow](https://celebs.allwomenstalk.com/off-the-wall-celebrity-baby-names/)
+- [is nick cage a good actor](https://movies.allwomenstalk.com/worst-actors-of-our-time/)
+- [jeannine russell age](https://celebs.allwomenstalk.com/celebs-with-killer-curves/)
+- [funny quotes celebrities](https://celebs.allwomenstalk.com/stupidest-quotes-celebrities-have-blurted-out/)
+- [embarrassing moments celebrities](https://celebs.allwomenstalk.com/most-embarrassing-celeb-moments-youve-got-to-hear-about/)
+- [best mugshots ever](https://celebs.allwomenstalk.com/top-celebrity-mug-shots/)
+- [celebrity holiday cards](https://allwomenstalk.com/celebrity-holiday-cards-pick-your-favorite/)
 - [7 Hair Products Celebs Love ...](https://allwomenstalk.com/7-hair-products-celebs-love/)
 - [10 Classic Beauty Buys for 2010 ...](https://allwomenstalk.com/classic-beauty-buys-for/)
 

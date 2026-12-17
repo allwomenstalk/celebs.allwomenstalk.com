@@ -3,7 +3,7 @@ title: "Meghan’s Christmas Radio Special Turns a Family Playlist Into a Holida
 description: "Archie and Lilibet recorded a greeting for Magic Radio. The hour also supports WellChild and offers two different ways to soundtrack December."
 url: "https://celebs.allwomenstalk.com/meghan-markle-magic-radio-christmas-playlist/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Meghan’s Christmas Radio Special Turns a Family Playlist Into a Holiday Show

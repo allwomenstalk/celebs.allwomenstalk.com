@@ -3,7 +3,7 @@ title: "Did You Know These Celebs Were Beauty Queens before They Became Stars ?"
 description: "Demi Lovato; Sarah Palin; Halle Berry; Katy Perry; Oprah"
 url: "https://celebs.allwomenstalk.com/did-you-know-these-celebs-were-beauty-queens-before-they-became-stars/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Did You Know These Celebs Were Beauty Queens before They Became Stars ?
@@ -57,15 +57,15 @@ Which of these celebrities were you least expecting to have a past in beauty pag
 ## Related Posts
 
 - [male us actors](https://movies.allwomenstalk.com/hottest-male-voice-actors/)
-- [pictures of hollywood actors](https://movies.allwomenstalk.com/hottest-hollywood-actors-of-all-time/)
 - [most awkward interviews](https://celebs.allwomenstalk.com/youll-cringe-at-these-unbelievably-awkward-celeb-interviews/)
 - [20 under 20](https://teen.allwomenstalk.com/most-influential-people-under-20/)
-- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
+- [pictures of hollywood actors](https://movies.allwomenstalk.com/hottest-hollywood-actors-of-all-time/)
+- [most famous child actors](https://celebs.allwomenstalk.com/child-stars-who-changed-dramatically/)
+- [lyia liu](https://fitness.allwomenstalk.com/celebrities-who-wear-waist-trainers/)
 - [harry potter cast oliver wood](https://celebs.allwomenstalk.com/where-the-supporting-harry-potter-cast-is-now/)
 - [celebrities](https://celebs.allwomenstalk.com/be-inspired-by-celebrities-who-have-branched-out-to-try-new-things/)
 - [was joan crawford beautiful](https://movies.allwomenstalk.com/classic-hollywood-stars/)
-- [lyia liu](https://fitness.allwomenstalk.com/celebrities-who-wear-waist-trainers/)
-- [most famous child actors](https://celebs.allwomenstalk.com/child-stars-who-changed-dramatically/)
+- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
 - [4 Celebs That Shot to Fame after Cosmetic Surgery....](https://celebs.allwomenstalk.com/celebs-that-shot-to-fame-after-cosmetic-surgery/)
 - [Oscar Memories: Silver Screen Beauties ...](https://allwomenstalk.com/oscar-memories-silver-screen-beauties/)
 

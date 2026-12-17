@@ -3,7 +3,7 @@ title: "Taylor Lautner Looks Refined for GQ Australia ..."
 description: "Wow, look who is all grown up and sexy in GQ Australia's November issue! Yes, it's the lusty werewolf we all know and swoon over, Taylor Lautner. I'm so used…"
 url: "https://celebs.allwomenstalk.com/taylor-lautner-looks-refined-for-gq-australia/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Taylor Lautner Looks Refined for GQ Australia ...
@@ -28,14 +28,14 @@ Who knew Taylor Lautner could look this good with his shirt on! What do you thin
 
 - [melissa mccarthy mother](https://lifestyle.allwomenstalk.com/moms-are-talking-with-melissa-mccarthy-over-at-ivorys-the-soap-dish/)
 - [Another Photo Shoot in NY ...](https://allwomenstalk.com/another-photo-shoot-in-ny/)
-- [Brit Scientist -- round 2, Date 4 ...](https://allwomenstalk.com/brit-scientist-round-2-date-4/)
-- [Lady Gaga Goes Country…](https://celebs.allwomenstalk.com/lady-gaga-goes-country/)
 - [Rihanna Wants You to See Everything...](https://celebs.allwomenstalk.com/rihanna-wants-you-to-see-everything/)
-- [The Fabulous Fanning Sisters for W Magazine ...](https://celebs.allwomenstalk.com/the-fabulous-fanning-sisters-for-w-magazine/)
-- [bess bistro austin](https://celebs.allwomenstalk.com/could-ryan-and-sandra-be-the-flavor-of/)
-- [An Elke in NY Update.](https://allwomenstalk.com/an-elke-in-ny-update/)
-- [And Just like That, I'm 19 Entertainment's Bitch a...](https://allwomenstalk.com/and-just-like-that-im-19-entertainments-bitch-a/)
 - [Racy Snaps Were Meant for Christina's Stylist ...](https://celebs.allwomenstalk.com/racy-snaps-were-meant-for-christinas-stylist/)
+- [bess bistro austin](https://celebs.allwomenstalk.com/could-ryan-and-sandra-be-the-flavor-of/)
+- [The Fabulous Fanning Sisters for W Magazine ...](https://celebs.allwomenstalk.com/the-fabulous-fanning-sisters-for-w-magazine/)
+- [And Just like That, I'm 19 Entertainment's Bitch a...](https://allwomenstalk.com/and-just-like-that-im-19-entertainments-bitch-a/)
+- [An Elke in NY Update.](https://allwomenstalk.com/an-elke-in-ny-update/)
+- [Lady Gaga Goes Country…](https://celebs.allwomenstalk.com/lady-gaga-goes-country/)
+- [Brit Scientist -- round 2, Date 4 ...](https://allwomenstalk.com/brit-scientist-round-2-date-4/)
 - [Is That Taylor or a Stripper?](https://celebs.allwomenstalk.com/momsen-looks-like-a-stripper/)
 - [Ashley Judd Now Treads a Little More Carefully…](https://celebs.allwomenstalk.com/ashley-judd-rape-culture-apology/)
 

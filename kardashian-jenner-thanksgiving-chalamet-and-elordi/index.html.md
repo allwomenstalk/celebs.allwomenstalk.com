@@ -3,7 +3,7 @@ title: "What PEOPLE Reported About the Kardashian–Jenner Thanksgiving"
 description: "A source told PEOPLE that Timothée Chalamet and Jacob Elordi both spent Thanksgiving with the family. Here’s what the report actually says."
 url: "https://celebs.allwomenstalk.com/kardashian-jenner-thanksgiving-chalamet-and-elordi/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # What PEOPLE Reported About the Kardashian–Jenner Thanksgiving

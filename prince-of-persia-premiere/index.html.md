@@ -3,7 +3,7 @@ title: "Who's Excited to See the Prince of Persia?"
 description: "I am I am! And not just because of Jake Gyllenhaal. I just loved the game! Here are photos from the Los Angeles Premiere of \"Prince Of Persia\". Grauman's…"
 url: "https://celebs.allwomenstalk.com/prince-of-persia-premiere/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Who's Excited to See the Prince of Persia?

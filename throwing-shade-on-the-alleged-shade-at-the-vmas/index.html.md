@@ -3,7 +3,7 @@ title: "Throwing Shade on the Alleged Shade at the VMAs ..."
 description: "Why does the internet try to cause drama where there is no drama? This year's VMAs had enough drama on their own – the snake snafu during Nicki Minaj's…"
 url: "https://celebs.allwomenstalk.com/throwing-shade-on-the-alleged-shade-at-the-vmas/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Throwing Shade on the Alleged Shade at the VMAs ...
@@ -21,14 +21,14 @@ Is this not some overblown BS? I'm officially throwing shade at everybody. Shade
 ## Related Posts
 
 - [Relive the Best Red Carpet Fashion from the Hollyw...](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-hollywood-film-awards/)
-- [Relive the Best Red Carpet Fashion from the Latin ...](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-latin-grammys/)
+- [MTV EMAs Recap: List of Winners & Red Carpet Fashi...](https://fashion.allwomenstalk.com/mtv-emas-recap-list-of-winners-red-carpet-fashion/)
+- [Who Was Nominated for the 2015 Golden Globes? Full...](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
 - [Love It or Hate It: Lena Dunham's Emmy Look ...](https://celebs.allwomenstalk.com/love-it-or-hate-it-lena-dunhams-emmy-look/)
 - [Beyonce, Sam Smith & Pharrell Lead in Grammy Nods ...](https://music.allwomenstalk.com/beyonce-sam-smith-pharrell-lead-in-grammy-nods-see-all-nominees-here/)
-- [Country Music Awards 2014 Recap: Red Carpet Arriva...](https://fashion.allwomenstalk.com/country-music-awards-recap-red-carpet-arrivals-winners/)
-- [Who Was Nominated for the 2015 Golden Globes? Full...](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
+- [Relive the Best Red Carpet Fashion from the Latin ...](https://fashion.allwomenstalk.com/relive-the-best-red-carpet-fashion-from-the-latin-grammys/)
 - [The Hunger Games: Mockingjay Premiere - What the S...](https://fashion.allwomenstalk.com/the-hunger-games-mockingjay-premiere-what-the-stars-wore-in-london/)
 - [AmfAR LA Inspiration Gala 2014: Best Dressed Celeb...](https://fashion.allwomenstalk.com/amfar-la-inspiration-gala-best-dressed-celebs/)
-- [MTV EMAs Recap: List of Winners & Red Carpet Fashi...](https://fashion.allwomenstalk.com/mtv-emas-recap-list-of-winners-red-carpet-fashion/)
+- [Country Music Awards 2014 Recap: Red Carpet Arriva...](https://fashion.allwomenstalk.com/country-music-awards-recap-red-carpet-arrivals-winners/)
 - [Who is 2014's Sexiest Man Alive? Find out Who Peop...](https://celebs.allwomenstalk.com/who-is-2014s-sexiest-man-alive-find-out-who-people-magazine-chose/)
 - [MTV EMAs' Hot Hostess - Eva Longoria ...](https://celebs.allwomenstalk.com/mtv-emas-hot-hostess-eva-longoria/)
 - [Celebrity Stalking at the Bob Hope Chrysler Classi...](https://allwomenstalk.com/celebrity-stalking-at-the-bob-hope-chrysler-classic/)

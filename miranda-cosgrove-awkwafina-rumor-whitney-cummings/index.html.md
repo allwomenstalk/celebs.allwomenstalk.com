@@ -3,7 +3,7 @@ title: "How a Miranda Cosgrove and Awkwafina Rumor Got Ahead of the Facts"
 description: "Whitney Cummings joked about the supposed engagement with Cosgrove beside her. Here’s how an anonymous item turned into a much bigger claim."
 url: "https://celebs.allwomenstalk.com/miranda-cosgrove-awkwafina-rumor-whitney-cummings/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # How a Miranda Cosgrove and Awkwafina Rumor Got Ahead of the Facts

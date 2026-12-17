@@ -3,7 +3,7 @@ title: "Selena & Justin Hold Hands - Almost!"
 description: "'Tis the season of holidays breakups, but nobody seemed to have given Justin Bieber and Selena Gomez the memo. The young duo who are rumored to be dating…"
 url: "https://celebs.allwomenstalk.com/selena-justin-hold-hands-almost/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Selena & Justin Hold Hands \- Almost!
@@ -19,16 +19,16 @@ Justin: Ha ha, my hair is WAY better than yours!
 
 ## Related Posts
 
-- [ed o'neill photo fan](https://celebs.allwomenstalk.com/ed-oneill-is-janes-biggest-fan/)
 - [vanessadoes](https://celebs.allwomenstalk.com/vanessa-does-sexy/)
-- [Adame Levine and Anne V for Vogue Russia: Hot or a...](https://celebs.allwomenstalk.com/adame-levine-and-anne-v-for-vogue-russia-hot-or-a-bit-much/)
-- [nsfw pasties](https://celebs.allwomenstalk.com/cher-forgets-her-pasties-nsfw/)
-- [Victoria Beckham: Thank God David Looks like Crap....](https://celebs.allwomenstalk.com/victoria-beckham-thank-god-david-looks-like-crap/)
-- [harpers bazaar uk](https://celebs.allwomenstalk.com/kate-winslet-for-harpers-bazaar-uk/)
-- [kate winslet und liz taylor](https://celebs.allwomenstalk.com/kate-winslet-channels-elizabeth-taylor-for-v-magazine/)
-- [marisa nsfw](https://celebs.allwomenstalk.com/marisa-miller-lets-them-loose-for-a-cause-nsfw/)
 - [forgotten jonas brother](https://celebs.allwomenstalk.com/jonas-brother-keen-on-glee/)
+- [harpers bazaar uk](https://celebs.allwomenstalk.com/kate-winslet-for-harpers-bazaar-uk/)
+- [nsfw pasties](https://celebs.allwomenstalk.com/cher-forgets-her-pasties-nsfw/)
+- [marisa nsfw](https://celebs.allwomenstalk.com/marisa-miller-lets-them-loose-for-a-cause-nsfw/)
+- [Adame Levine and Anne V for Vogue Russia: Hot or a...](https://celebs.allwomenstalk.com/adame-levine-and-anne-v-for-vogue-russia-hot-or-a-bit-much/)
+- [kate winslet und liz taylor](https://celebs.allwomenstalk.com/kate-winslet-channels-elizabeth-taylor-for-v-magazine/)
+- [Victoria Beckham: Thank God David Looks like Crap....](https://celebs.allwomenstalk.com/victoria-beckham-thank-god-david-looks-like-crap/)
 - [Somerhalder Takes a Bite of Green…](https://celebs.allwomenstalk.com/somerhalder-takes-a-bite-of-green/)
+- [ed o'neill photo fan](https://celebs.allwomenstalk.com/ed-oneill-is-janes-biggest-fan/)
 - [5 Celebrity Couples Who Recently Said Yes!](https://wedding.allwomenstalk.com/5-celebrity-couples-who-recently-said-yes/)
 - [Chris Brown to Collaborate with Justin Bieber ...](https://celebs.allwomenstalk.com/chris-brown-to-collaborate-with-justin-bieber/)
 

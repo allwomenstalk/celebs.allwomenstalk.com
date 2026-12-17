@@ -3,7 +3,7 @@ title: "7 Classic Hollywood Pin-up Girls That We Adore ..."
 description: "Betty Grable – Dec. 18, 1916 – July 2, 1973; Rita Hayworth – Oct. 17, 1918 – May 14, 1987; Bettie Page – Apr. 22, 1923 – Dec. 11. 2008"
 url: "https://celebs.allwomenstalk.com/classic-hollywood-pin-up-girls-that-we-adore/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 7 Classic Hollywood Pin\-up Girls That We Adore ...
@@ -57,14 +57,14 @@ All of these gals were at the top of their game during their time as a pin-up gi
 ## Related Posts
 
 - [inspirational movies for women](https://movies.allwomenstalk.com/biolographical-movies-about-inspiring-women/)
-- [queens beyond beauty](https://beauty.allwomenstalk.com/women-who-went-beyond-being-beauty-queens/)
-- [thoughts on feminism](https://lifestyle.allwomenstalk.com/thoughts-about-feminism-that-are-perfectly-fine/)
-- [curvy female athletes](https://fitness.allwomenstalk.com/of-the-fittest-women-in-the-world-and-how-they-achieved-this-status/)
 - [funniest girl in the world](https://movies.allwomenstalk.com/funniest-women-on-tv-who-never-get-old/)
+- [thoughts on feminism](https://lifestyle.allwomenstalk.com/thoughts-about-feminism-that-are-perfectly-fine/)
+- [top characters in game of thrones](https://movies.allwomenstalk.com/most-fabulous-female-characters-in-game-of-thrones/)
+- [curvy female athletes](https://fitness.allwomenstalk.com/of-the-fittest-women-in-the-world-and-how-they-achieved-this-status/)
 - [maritoni fernandez cancer survivor](https://health.allwomenstalk.com/inspiring-breast-cancer-survivors/)
 - [love majewski](https://movies.allwomenstalk.com/outrageous-women-from-vh1s-mob-wives/)
+- [queens beyond beauty](https://beauty.allwomenstalk.com/women-who-went-beyond-being-beauty-queens/)
 - [fangirl things](https://movies.allwomenstalk.com/different-types-of-fangirls-you-will-encounter/)
-- [top characters in game of thrones](https://movies.allwomenstalk.com/most-fabulous-female-characters-in-game-of-thrones/)
 - [spunk movie](https://movies.allwomenstalk.com/female-movie-characters-with-spunk/)
 - [5 Sexy Vampire Girls from the Twilight Series ...](https://twilight.allwomenstalk.com/5-sexy-vampire-girls-from-the-twilight-series/)
 - [10 Stunning Leading Ladies ...](https://movies.allwomenstalk.com/stunning-leading-ladies/)

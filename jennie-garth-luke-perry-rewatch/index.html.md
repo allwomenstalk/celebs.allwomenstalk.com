@@ -3,7 +3,7 @@ title: "Jennie Garth Rewatched Luke Perry’s 90210 Return and Heard the Knock i
 description: "On 9021OMG, a scene about Dylan McKay coming home became a moment about the friend Garth still catches herself expecting to see."
 url: "https://celebs.allwomenstalk.com/jennie-garth-luke-perry-rewatch/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Jennie Garth Rewatched Luke Perry’s 90210 Return and Heard the Knock in a New Way

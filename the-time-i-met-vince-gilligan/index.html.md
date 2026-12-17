@@ -3,7 +3,7 @@ title: "Showbiz Story: the Time I Met Vince Gilligan ..."
 description: "December 3rd, 2013 was one of the best nights of my life as it was the time I met Vince Gilligan , one of my favorite TV writers. Tickets had sold out fast…"
 url: "https://celebs.allwomenstalk.com/the-time-i-met-vince-gilligan/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Showbiz Story: the Time I Met Vince Gilligan ...
@@ -33,15 +33,15 @@ A cool moment, I must say. #AMC Networks #BreakingBad #WalterWhite
 ## Related Posts
 
 - [while analyzing sonia's features, you noticed that...](https://love.allwomenstalk.com/what-happened-on-my-nightmare-date/)
-- [Living the High Life ...](https://lifestyle.allwomenstalk.com/living-the-high-life/)
-- [color riche smoky pearly pink](https://books.allwomenstalk.com/distrubing-issues-in-our-favorite-fairy-tales/)
-- [A Cure for Chaos ...](https://parenting.allwomenstalk.com/a-cure-for-chaos/)
-- [just me patsy](https://inspiration.allwomenstalk.com/my-life-by-just-paty/)
-- [Dingo on the Plains by Aaron Solomon ...](https://inspiration.allwomenstalk.com/dingo-on-the-plains-by-aaron-solomon/)
-- [different types of immigrants](https://lifestyle.allwomenstalk.com/different-types-of-immigrants/)
-- [short stories about memory](https://books.allwomenstalk.com/memory-a-short-story/)
-- [TV Shows Turning 20 in 2018 ...](https://movies.allwomenstalk.com/tv-shows-turning-20-in-2018/)
 - [Stop the Survivor Shaming ...](https://lifestyle.allwomenstalk.com/why-we-should-see-victims-of-abuse-as-survivors/)
+- [TV Shows Turning 20 in 2018 ...](https://movies.allwomenstalk.com/tv-shows-turning-20-in-2018/)
+- [different types of immigrants](https://lifestyle.allwomenstalk.com/different-types-of-immigrants/)
+- [just me patsy](https://inspiration.allwomenstalk.com/my-life-by-just-paty/)
+- [short stories about memory](https://books.allwomenstalk.com/memory-a-short-story/)
+- [A Cure for Chaos ...](https://parenting.allwomenstalk.com/a-cure-for-chaos/)
+- [Living the High Life ...](https://lifestyle.allwomenstalk.com/living-the-high-life/)
+- [Dingo on the Plains by Aaron Solomon ...](https://inspiration.allwomenstalk.com/dingo-on-the-plains-by-aaron-solomon/)
+- [color riche smoky pearly pink](https://books.allwomenstalk.com/distrubing-issues-in-our-favorite-fairy-tales/)
 - [Kevin Spacey: It's Gossip, Bottom Line...](https://celebs.allwomenstalk.com/kevin-spacey-its-gossip-bottom-line/)
 - [Seth Rogen Bares His Soul to Stern...](https://celebs.allwomenstalk.com/seth-rogen-bares-his-soul-to-stern/)
 

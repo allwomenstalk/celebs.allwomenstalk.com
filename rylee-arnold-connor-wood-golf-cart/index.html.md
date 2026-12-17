@@ -3,7 +3,7 @@ title: "Rylee Arnold and Connor Wood’s Vegas Reel Has a Backstory on the Dance
 description: "The Dancing with the Stars partners reunited at a golf event after Arnold and Walker Lyons announced their split. Their own accounts give the video a clearer context than the rumors do."
 url: "https://celebs.allwomenstalk.com/rylee-arnold-connor-wood-golf-cart/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Rylee Arnold and Connor Wood’s Vegas Reel Has a Backstory on the Dance Floor

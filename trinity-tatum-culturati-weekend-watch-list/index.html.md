@@ -3,7 +3,7 @@ title: "Love Island Winner Trinity Tatum Has a Weekend Watch List for You"
 description: "Her Culturati 50 picks make room for a music biopic, a campus comedy and a halftime show worth playing again."
 url: "https://celebs.allwomenstalk.com/trinity-tatum-culturati-weekend-watch-list/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Love Island Winner Trinity Tatum Has a Weekend Watch List for You

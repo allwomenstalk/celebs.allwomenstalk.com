@@ -3,7 +3,7 @@ title: "9 Worst Celebrity Publicity Stunts We Have Ever Seen ..."
 description: "Joe Jonas & Demi Lovato’s Relationship; Paris Hilton’s Sex Tape; Kanye West’s 2009 VMA Interruption; Charlie Sheen’s Melt down"
 url: "https://celebs.allwomenstalk.com/worst-celebrity-publicity-stunts-we-have-ever-seen/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 9 Worst Celebrity Publicity Stunts We Have Ever Seen ...
@@ -68,15 +68,15 @@ One thing’s for sure, there’s never a dull moment in Hollywood. It seems lik
 
 ## Related Posts
 
+- [jamie lynn weight gain](https://celebs.allwomenstalk.com/dramatic-celebrity-weight-loss-stories/)
 - [most scandalous celebrities](https://celebs.allwomenstalk.com/scandalous-celebrity-murders-that-shook-hollywood/)
 - [celebrity bffs](https://celebs.allwomenstalk.com/celebrity-bffs-who-are-the-real-deal/)
-- [twins who are both actors](https://celebs.allwomenstalk.com/celebrities-you-didnt-know-were-twins-thatll-surprise-you/)
 - [black haired female actresses](https://celebs.allwomenstalk.com/funniest-female-actresses-in-hollywood/)
-- [real life tv couples](https://movies.allwomenstalk.com/adorable-tv-couples-you-wish-were-dating-in-real-life/)
-- [jamie lynn weight gain](https://celebs.allwomenstalk.com/dramatic-celebrity-weight-loss-stories/)
-- [stylish celebrities](https://fashion.allwomenstalk.com/stylish-celebrities-under-20-who-have-style-beyond-their-years/)
-- [lucy pinder toppless](https://celebs.allwomenstalk.com/good-hearted-celebrities-who-took-adopted-children-under-their-wings/)
+- [twins who are both actors](https://celebs.allwomenstalk.com/celebrities-you-didnt-know-were-twins-thatll-surprise-you/)
 - [polydactyly celebrities](https://celebs.allwomenstalk.com/celebrities-with-body-deformities-that-will-shock-you/)
+- [stylish celebrities](https://fashion.allwomenstalk.com/stylish-celebrities-under-20-who-have-style-beyond-their-years/)
+- [real life tv couples](https://movies.allwomenstalk.com/adorable-tv-couples-you-wish-were-dating-in-real-life/)
+- [lucy pinder toppless](https://celebs.allwomenstalk.com/good-hearted-celebrities-who-took-adopted-children-under-their-wings/)
 - [late bloomer celebrities](https://celebs.allwomenstalk.com/celebrities-who-found-success-later-in-life/)
 - [7 Greatly Astonishing Celebrity Scandals ...](https://celebs.allwomenstalk.com/greatly-astonishing-celebrity-scandals/)
 - [9 Most Shocking Celebrity Scandals of 2009...rity ...](https://allwomenstalk.com/most-shocking-celebrity-scandals-of/)

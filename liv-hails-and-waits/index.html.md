@@ -3,7 +3,7 @@ title: "Liv Tyler Street Style: How to Elevate Her Casual NYC Outfit"
 description: "When it comes to effortlessly chic star fashion, Liv Tyler ’s off-duty looks always catch our eye. Spotted as she hails a taxi cab in the iconic West Village…"
 url: "https://celebs.allwomenstalk.com/liv-hails-and-waits/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Liv Tyler Street Style: How to Elevate Her Casual NYC Outfit
@@ -41,15 +41,15 @@ Well, at least the yellow bag is kinda cute, right? A bright leather handbag or 
 ## Related Posts
 
 - [entourage series 7](https://celebs.allwomenstalk.com/season-7-premiere-of-entourage/)
-- [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
-- [paris stylo primped previous](https://celebs.allwomenstalk.com/szohr-in-soho/)
 - [3 Photos of McConaughey in a Shirt and Tie ...](https://celebs.allwomenstalk.com/mcconaughey-in-a-shirt-and-tie/)
-- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
-- [brigitte nielsen height in feet](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
-- [6 Photos of Holmes and Her Girls ...](https://celebs.allwomenstalk.com/holmes-and-her-girls/)
-- [shakira hottest](https://celebs.allwomenstalk.com/shakira-stretches-it-out/)
+- [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
 - [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
+- [paris stylo primped previous](https://celebs.allwomenstalk.com/szohr-in-soho/)
+- [shakira hottest](https://celebs.allwomenstalk.com/shakira-stretches-it-out/)
+- [brigitte nielsen height in feet](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
 - [27 Photos of "the a-Team" Premiere ...](https://celebs.allwomenstalk.com/the-a-team-premiere/)
+- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
+- [6 Photos of Holmes and Her Girls ...](https://celebs.allwomenstalk.com/holmes-and-her-girls/)
 - [Kelly Brook's Dress- Too Tight or Just Right?](https://celebs.allwomenstalk.com/kellys-tight-dress/)
 - [Is That Taylor or a Stripper?](https://celebs.allwomenstalk.com/momsen-looks-like-a-stripper/)
 

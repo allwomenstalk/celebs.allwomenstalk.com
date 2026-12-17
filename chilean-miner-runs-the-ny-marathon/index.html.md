@@ -3,7 +3,7 @@ title: "Chilean Miner Runs the NY Marathon ..."
 description: "The Chilean miner, Edison Pena, ran the NY Marathon today along with a host of other celebrities. Edison Pena, was one of the miners stuck underground for 69…"
 url: "https://celebs.allwomenstalk.com/chilean-miner-runs-the-ny-marathon/"
 category: "celebs"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Chilean Miner Runs the NY Marathon ...
