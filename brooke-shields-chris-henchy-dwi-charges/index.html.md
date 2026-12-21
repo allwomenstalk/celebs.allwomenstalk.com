@@ -3,7 +3,7 @@ title: "Brooke Shields’ Husband Chris Henchy Faces DWI Charges: What the Case 
 description: "Police report details have emerged following the December arrest. Henchy's attorney disputes the account of him leaving the scene."
 url: "https://celebs.allwomenstalk.com/brooke-shields-chris-henchy-dwi-charges/"
 category: "celebs"
-last_updated: "2026-12-18"
+last_updated: "2026-12-21"
 ---
 
 # Brooke Shields’ Husband Chris Henchy Faces DWI Charges: What the Case Actually Establishes

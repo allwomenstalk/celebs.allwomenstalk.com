@@ -3,7 +3,7 @@ title: "Has Taylor Swift Announced a Pregnancy? What’s Publicly Confirmed"
 description: "Posts circulated after a football game and a Toy Story 5 event. Here’s what the coverage actually establishes and how to check an announcement before sharing it."
 url: "https://celebs.allwomenstalk.com/taylor-swift-pregnancy-announcement-fact-check/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Has Taylor Swift Announced a Pregnancy? What’s Publicly Confirmed

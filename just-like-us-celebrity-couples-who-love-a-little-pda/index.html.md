@@ -3,7 +3,7 @@ title: "Just like Us? Celebrity Couples Who Love a Little PDA ..."
 description: "Ian Somerhalder & Nikki Reed; Drew Barrymore & Will Kopeland; Nicole Kidman & Keith Urban; Kim Kardashian & Kanye West; Emma Stone & Andrew Garfield"
 url: "https://celebs.allwomenstalk.com/just-like-us-celebrity-couples-who-love-a-little-pda/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Just like Us? Celebrity Couples Who Love a Little PDA ...
@@ -74,16 +74,16 @@ Which couple do you think had the best PDA moment?
 
 ## Related Posts
 
-- [la maximalist eyeshadow primped previous](https://celebs.allwomenstalk.com/whoa-who-knew-these-celebs-are-the-same-age/)
-- [what would you do if you meet your favourite celeb...](https://celebs.allwomenstalk.com/tricks-that-might-help-you-meet-your-favorite-celebrity/)
-- [most freckles in the world](https://celebs.allwomenstalk.com/celebrities-with-freckles-thatll-make-you-embrace-your-own/)
+- [celebrity classes](https://celebs.allwomenstalk.com/celebrity-college-classes-youll-want-to-enroll-in/)
 - [celebrities with cat](https://celebs.allwomenstalk.com/celebrities-who-are-major-cat-ladies/)
 - [florence welch natural hair color](https://hair.allwomenstalk.com/these-fiery-celeb-redheads-will-finally-convince-you-to-take-the-plunge/)
-- [shakira guinness world records](https://celebs.allwomenstalk.com/celebrities-with-guinness-world-records/)
-- [ian somerhalder niece](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-3/)
+- [what would you do if you meet your favourite celeb...](https://celebs.allwomenstalk.com/tricks-that-might-help-you-meet-your-favorite-celebrity/)
 - [barrie james o'neill height](https://celebs.allwomenstalk.com/celebrity-couples-who-split-in/)
-- [celebrity classes](https://celebs.allwomenstalk.com/celebrity-college-classes-youll-want-to-enroll-in/)
+- [la maximalist eyeshadow primped previous](https://celebs.allwomenstalk.com/whoa-who-knew-these-celebs-are-the-same-age/)
+- [ian somerhalder niece](https://celebs.allwomenstalk.com/celebrity-posts-you-mightve-missed-this-weekend-3/)
 - [rumer willis wardrobe](https://celebs.allwomenstalk.com/yikes-celebs-their-wardrobe-malfunctions/)
+- [shakira guinness world records](https://celebs.allwomenstalk.com/celebrities-with-guinness-world-records/)
+- [most freckles in the world](https://celebs.allwomenstalk.com/celebrities-with-freckles-thatll-make-you-embrace-your-own/)
 - [Will Smith and Jada Pinkett Smith - Greatest Celeb...](https://allwomenstalk.com/will-smith-and-jada-pinkett-smith-greatest-celebrity-love-story/)
 - [Top 10 Most Adorable Movie Couples ...](https://allwomenstalk.com/top-10-most-adorable-movie-couples/)
 

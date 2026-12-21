@@ -3,7 +3,7 @@ title: "Erin Andrews Explains the Thanksgiving Clip With Tom Brady"
 description: "On her podcast, the Fox Sports reporter said the viral knee pat came during a broadcast with a family atmosphere."
 url: "https://celebs.allwomenstalk.com/erin-andrews-tom-brady-thanksgiving-clip/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Erin Andrews Explains the Thanksgiving Clip With Tom Brady

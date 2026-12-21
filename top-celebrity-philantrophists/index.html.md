@@ -3,7 +3,7 @@ title: "Top Celebrity Philantrophists ..."
 description: "No guesses for who topped the list of Top 3 Celebrity Philanthropists as released by Hollyscoop. Of course it is Oprah!! To be honest I'm sort of bored of…"
 url: "https://celebs.allwomenstalk.com/top-celebrity-philantrophists/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Top Celebrity Philantrophists ...
@@ -28,16 +28,16 @@ I wonder where Angelina Jolie, Brad Pitt, Bono, Madonna and the rest of the usua
 
 ## Related Posts
 
-- [8 Celebrity Pictures to Enjoy Today ...](https://celebs.allwomenstalk.com/celebrity-pictures-to-enjoy-today/)
-- [7 Celebrities I Would like to Hang with ...](https://celebs.allwomenstalk.com/7-celebrities-i-would-like-to-hang-with/)
-- [down to earth actresses](https://celebs.allwomenstalk.com/most-down-to-earth-celebrities/)
-- [celebrities with body parts insured](https://celebs.allwomenstalk.com/top-celebrity-insured-body-parts/)
 - [best celebrity diets](https://celebs.allwomenstalk.com/top-bizarre-celebrity-diets/)
+- [8 Celebrity Pictures to Enjoy Today ...](https://celebs.allwomenstalk.com/celebrity-pictures-to-enjoy-today/)
 - [celebrity marriage proposals](https://celebs.allwomenstalk.com/inspiring-and-sweet-celebrity-marriage-proposals/)
-- [female celebrity smokers uk](https://celebs.allwomenstalk.com/women-celebrities-who-smoke/)
 - [celebrity wedding favors](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
-- [famous people who smoke weed](https://celebs.allwomenstalk.com/celebrities-who-smoke-weed/)
+- [celebrities with body parts insured](https://celebs.allwomenstalk.com/top-celebrity-insured-body-parts/)
+- [female celebrity smokers uk](https://celebs.allwomenstalk.com/women-celebrities-who-smoke/)
 - [men who look better with age](https://celebs.allwomenstalk.com/celebrity-men-that-look-better-with-age/)
+- [famous people who smoke weed](https://celebs.allwomenstalk.com/celebrities-who-smoke-weed/)
+- [down to earth actresses](https://celebs.allwomenstalk.com/most-down-to-earth-celebrities/)
+- [7 Celebrities I Would like to Hang with ...](https://celebs.allwomenstalk.com/7-celebrities-i-would-like-to-hang-with/)
 - [The Most Overpaid Actors in Hollywood ...](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
 - [Highest Earning Celebrities of 2010...](https://celebs.allwomenstalk.com/highest-earning-celebrities-of/)
 

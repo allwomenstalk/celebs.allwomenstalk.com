@@ -3,7 +3,7 @@ title: "New Year Bash Wrap-up: Part 2 ..."
 description: "Chapter Two: Kim Sings To A New Tune... Kim Kardashian played host to a kick-ass party at one of Vegas' most favored party locations - Tao. As host, not only…"
 url: "https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-2/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # New Year Bash Wrap\-up: Part 2 ...
@@ -36,16 +36,16 @@ So what did you do on the 31st??
 
 ## Related Posts
 
-- [cool butterflies](https://gardening.allwomenstalk.com/5-cool-butterflies/)
 - [best rags to riches stories](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
-- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
-- [amazing butterflies](https://gardening.allwomenstalk.com/5-amazing-butterflies/)
-- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
-- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
-- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
-- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
 - [dadt pink](https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/)
+- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
+- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
+- [cool butterflies](https://gardening.allwomenstalk.com/5-cool-butterflies/)
+- [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
+- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
 - [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
+- [amazing butterflies](https://gardening.allwomenstalk.com/5-amazing-butterflies/)
+- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
 - [5 Ways to Celebrate Your New Year's Eve Wedding .....](https://wedding.allwomenstalk.com/5-ways-to-celebrate-your-new-years-eve-wedding/)
 - [Some Fun Stuff....](https://allwomenstalk.com/some-fun-stuff/)
 

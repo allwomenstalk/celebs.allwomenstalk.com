@@ -3,7 +3,7 @@ title: "21 Photos of \"the Losers\" Premiere ..."
 description: "Check out photos from the Los Angeles Premiere of \"The Losers\" held at the Grauman's Chinese Theatre, Hollywood, CA on April 20 2010. Of course, everyone was…"
 url: "https://celebs.allwomenstalk.com/the-losers-premiere/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 21 Photos of "the Losers" Premiere ...
@@ -73,12 +73,12 @@ Who rocked the red carpet according to you? Tell me all!
 - [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-robin-hood-premiere/)
 - [jane march clash of the titans](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
 - [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-on-tour-premiere/)
-- [Pick Best Dressed at the "Kick-Ass" Premiere in L....](https://celebs.allwomenstalk.com/kick-ass-premiere/)
-- [33 Photos of the Met Costume Institute Gala ...](https://celebs.allwomenstalk.com/met-costume-gala/)
-- [10 Photos of "Raavan" Premiere ...](https://celebs.allwomenstalk.com/raavan-premiere/)
-- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-the-tree-premiere/)
-- [twilight movie photos](https://celebs.allwomenstalk.com/the-twilight-saga-eclipse-premiere/)
 - [scott pilgrim pictures](https://celebs.allwomenstalk.com/scott-pilgrim-vs-the-world-premiere/)
+- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-the-tree-premiere/)
+- [Pick Best Dressed at the "Kick-Ass" Premiere in L....](https://celebs.allwomenstalk.com/kick-ass-premiere/)
+- [10 Photos of "Raavan" Premiere ...](https://celebs.allwomenstalk.com/raavan-premiere/)
+- [twilight movie photos](https://celebs.allwomenstalk.com/the-twilight-saga-eclipse-premiere/)
+- [33 Photos of the Met Costume Institute Gala ...](https://celebs.allwomenstalk.com/met-costume-gala/)
 - [2010 mtv movie awards](https://celebs.allwomenstalk.com/mtv-movie-awards/)
 - [9 Photos of Kristen Stewart at "the Runaways" Prem...](https://celebs.allwomenstalk.com/9-photos-of-kristen-arrives/)
 - [36 Photos of the "GLEE" Spring Premiere Soiree ...](https://celebs.allwomenstalk.com/glee-premiere/)

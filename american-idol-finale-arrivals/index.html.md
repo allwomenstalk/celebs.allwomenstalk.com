@@ -3,7 +3,7 @@ title: "And the Winner of American Idol 9 is ..."
 description: "Yes yes, the much deserving Lee DeWyze was crowned the winner at the American Idol 9 Finale 2010. Check out photos from the star studded arrivals at the Nokia…"
 url: "https://celebs.allwomenstalk.com/american-idol-finale-arrivals/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # And the Winner of American Idol 9 is ...
@@ -146,15 +146,15 @@ Are you happy that Lee won or would you have rather had someone else win? Honest
 ## Related Posts
 
 - [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
-- [kristen dunst](https://celebs.allwomenstalk.com/dunsts-bikini-body/)
-- [kimberly wyatt legs](https://celebs.allwomenstalk.com/wyatts-short-shorts/)
 - [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
 - [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
 - [peyton list short hair](https://celebs.allwomenstalk.com/ginnifer-and-peyton-head-to-work/)
-- [paris hilton soles](https://celebs.allwomenstalk.com/paris-gets-a-lift/)
-- [jonah hex makeup](https://celebs.allwomenstalk.com/premiere-of-jonah-hex/)
-- [amy poehler pregnant?](https://celebs.allwomenstalk.com/pregnant-poehler-gets-groceries/)
 - [megan fox in her 20s](https://celebs.allwomenstalk.com/megan-fox-and-her-pink-underwear/)
+- [paris hilton soles](https://celebs.allwomenstalk.com/paris-gets-a-lift/)
+- [kimberly wyatt legs](https://celebs.allwomenstalk.com/wyatts-short-shorts/)
+- [jonah hex makeup](https://celebs.allwomenstalk.com/premiere-of-jonah-hex/)
+- [kristen dunst](https://celebs.allwomenstalk.com/dunsts-bikini-body/)
+- [amy poehler pregnant?](https://celebs.allwomenstalk.com/pregnant-poehler-gets-groceries/)
 - [10 Big Celebrity News of 2011 ...](https://celebs.allwomenstalk.com/big-celebrity-news-of/)
 - [Men Disappoint on 'American Idol' ...](https://allwomenstalk.com/men-disappoint-on-american-idol/)
 

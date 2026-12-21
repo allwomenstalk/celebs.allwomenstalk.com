@@ -3,7 +3,7 @@ title: "Remembering Marlyne Barrett, the Charge Nurse at the Heart of Chicago Me
 description: "The actress who played Maggie Lockwood died December 5 at 48. Colleagues paid tribute, and an episode this week honored the performer who helped shape the NBC drama."
 url: "https://celebs.allwomenstalk.com/remembering-marlyne-barrett-chicago-med/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Remembering Marlyne Barrett, the Charge Nurse at the Heart of Chicago Med

@@ -3,7 +3,7 @@ title: "The Highest Earning Celebrities of 2010: A Look Back at the Year's Top E
 description: "Oprah: Estimated Earnings: $315 Million; James Cameron: Estimated Earnings: $210 Million; Tyler Perry: Estimated Earnings: $125 Million"
 url: "https://celebs.allwomenstalk.com/highest-earning-celebrities-of/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # The Highest Earning Celebrities of 2010: A Look Back at the Year's Top Earners
@@ -114,16 +114,16 @@ The courtroom queen proved that daytime television could be an absolute goldmine
 
 ## Related Posts
 
-- [celebrity cancer survivors](https://celebs.allwomenstalk.com/wonderfully-remarkable-celebrity-cancer-survivor-stories/)
-- [Sexiest Men Alive up for Auction ...](https://celebs.allwomenstalk.com/sexiest-men-alive-up-for-auction/)
-- [celebrity news 2011](https://celebs.allwomenstalk.com/big-celebrity-news-of/)
-- [most famous affairs](https://love.allwomenstalk.com/extraordinary-famous-love-affairs/)
-- [ray kroc's wives](https://celebs.allwomenstalk.com/celebrities-with-addictions/)
-- [most popular person](https://celebs.allwomenstalk.com/gorgeous-full-figured-celebrities/)
-- [sarah jessica parker south oark](https://celebs.allwomenstalk.com/favourite-south-park-celebrity-targets/)
 - [current events with celebrities](https://celebs.allwomenstalk.com/best-celebrity-gossip-websites/)
 - [sundance film festival outfits](https://allwomenstalk.com/star-sightings-at-the-sundance-film-festival-january-18-22/)
+- [celebrity news 2011](https://celebs.allwomenstalk.com/big-celebrity-news-of/)
+- [Sexiest Men Alive up for Auction ...](https://celebs.allwomenstalk.com/sexiest-men-alive-up-for-auction/)
+- [most famous affairs](https://love.allwomenstalk.com/extraordinary-famous-love-affairs/)
+- [most popular person](https://celebs.allwomenstalk.com/gorgeous-full-figured-celebrities/)
+- [sarah jessica parker south oark](https://celebs.allwomenstalk.com/favourite-south-park-celebrity-targets/)
+- [celebrity cancer survivors](https://celebs.allwomenstalk.com/wonderfully-remarkable-celebrity-cancer-survivor-stories/)
 - [cute guys wearing skirts](https://celebs.allwomenstalk.com/sexiest-celebrity-men-in-skirts/)
+- [ray kroc's wives](https://celebs.allwomenstalk.com/celebrities-with-addictions/)
 - [The Most Overpaid Actors in Hollywood ...](https://celebs.allwomenstalk.com/the-most-overpaid-actors-in-hollywood/)
 - [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
 

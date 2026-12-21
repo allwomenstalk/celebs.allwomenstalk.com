@@ -3,7 +3,7 @@ title: "Do You like Kylie Minogue's Airport Style?"
 description: "Kylie Minogue arrives at the Nice airport in good spirits as she heads to the 63rd Cannes Film Festival. What's not to like about her style? She looks…"
 url: "https://celebs.allwomenstalk.com/kylie-lands-in-nice/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Do You like Kylie Minogue's Airport Style?
@@ -24,16 +24,16 @@ Who else loves happy Kylie?
 
 ## Related Posts
 
-- [6 Photos of Holmes and Her Girls ...](https://celebs.allwomenstalk.com/holmes-and-her-girls/)
-- [entourage series 7](https://celebs.allwomenstalk.com/season-7-premiere-of-entourage/)
-- [antonio banderas photoshoot](https://celebs.allwomenstalk.com/antonios-motorbike-team/)
-- [in my sleep 2010](https://celebs.allwomenstalk.com/in-my-sleep-premiere/)
-- [liv tyler tights](https://celebs.allwomenstalk.com/liv-hails-and-waits/)
-- [brooklyn decker just go with it bikini](https://celebs.allwomenstalk.com/brooklyns-bikini-bod/)
-- [fox upfronts](https://celebs.allwomenstalk.com/fox-upfronts-in-central-park/)
-- [paris stylo primped previous](https://celebs.allwomenstalk.com/szohr-in-soho/)
 - [3 Photos of McConaughey in a Shirt and Tie ...](https://celebs.allwomenstalk.com/mcconaughey-in-a-shirt-and-tie/)
+- [in my sleep 2010](https://celebs.allwomenstalk.com/in-my-sleep-premiere/)
+- [6 Photos of Holmes and Her Girls ...](https://celebs.allwomenstalk.com/holmes-and-her-girls/)
+- [paris stylo primped previous](https://celebs.allwomenstalk.com/szohr-in-soho/)
+- [entourage series 7](https://celebs.allwomenstalk.com/season-7-premiere-of-entourage/)
+- [brooklyn decker just go with it bikini](https://celebs.allwomenstalk.com/brooklyns-bikini-bod/)
 - [27 Photos of "the a-Team" Premiere ...](https://celebs.allwomenstalk.com/the-a-team-premiere/)
+- [antonio banderas photoshoot](https://celebs.allwomenstalk.com/antonios-motorbike-team/)
+- [liv tyler tights](https://celebs.allwomenstalk.com/liv-hails-and-waits/)
+- [fox upfronts](https://celebs.allwomenstalk.com/fox-upfronts-in-central-park/)
 - [Kourtney Kardashian's Nude Look- Hot or Not?](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)
 - [Kate Bosworth's Skinny Cargo Pants- Hot or Not?](https://celebs.allwomenstalk.com/kates-skinny-cargo-pants/)
 

@@ -3,7 +3,7 @@ title: "7 Celebrity Couples Who Never Made It down the Aisle ..."
 description: "Brad Pitt & Gwyneth Paltrow; Jennifer Lopez & Ben Affleck...; Britney Spears & Jason Trawick,; Johnny Depp & Vanessa Paradis"
 url: "https://celebs.allwomenstalk.com/celebrity-couples-who-never-made-it-down-the-aisle/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Celebrity Couples Who Never Made It down the Aisle ...
@@ -56,16 +56,16 @@ So, did you know about any of these celebrity couples who never made it down the
 
 ## Related Posts
 
-- [amandla stenberg as a kid](https://movies.allwomenstalk.com/up-and-coming-actresses-to-look-out-for/)
-- [celebrities that give back](https://celebs.allwomenstalk.com/celebrities-who-give-back/)
-- [celebrity clothes for less](https://celebs.allwomenstalk.com/celebrity-looks-for-less-sites-to-check-out/)
-- [adan canto vampire diaries](https://celebs.allwomenstalk.com/hunky-new-actors-were-beginning-to-see-more-of/)
-- [famous tv parents](https://celebs.allwomenstalk.com/celebrities-who-are-only-famous-because-of-their-parents/)
 - [what are the hemsworth brothers names](https://celebs.allwomenstalk.com/hottest-celebrity-siblings/)
 - [boys singer](https://celebs.allwomenstalk.com/hottest-male-singers/)
 - [true blood bloopers](https://celebs.allwomenstalk.com/celebrity-social-media-bloopers/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/unlikely-celebrity-style-icons/)
+- [famous tv parents](https://celebs.allwomenstalk.com/celebrities-who-are-only-famous-because-of-their-parents/)
+- [celebrity clothes for less](https://celebs.allwomenstalk.com/celebrity-looks-for-less-sites-to-check-out/)
+- [amandla stenberg as a kid](https://movies.allwomenstalk.com/up-and-coming-actresses-to-look-out-for/)
+- [celebrities that give back](https://celebs.allwomenstalk.com/celebrities-who-give-back/)
 - [famous celebrities in europe](https://celebs.allwomenstalk.com/hottest-european-actors/)
+- [adan canto vampire diaries](https://celebs.allwomenstalk.com/hunky-new-actors-were-beginning-to-see-more-of/)
 - [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
 - [7 Celebrity Weddings I Wish I'd Been Invited Too ....](https://allwomenstalk.com/7-celebrity-weddings-i-wish-id-been-invited-too/)
 

@@ -3,7 +3,7 @@ title: "Kyle Richards Not Sure about Being a Housewife…"
 description: "With The Real Housewives of Beverly Hills being picked up for a second season, we would have expected the same fun, the same melodrama and the same cast as…"
 url: "https://celebs.allwomenstalk.com/kyle-richards-not-sure-about-being-a-housewife/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Kyle Richards Not Sure about Being a Housewife…
@@ -23,15 +23,15 @@ Not that I am the biggest fan of the show, but I do wonder how much of the origi
 ## Related Posts
 
 - [Britney Tweets about Jason's Beatings ...](https://celebs.allwomenstalk.com/britney-tweets-about-jasons-beatings/)
-- [take a risk chris brown](https://celebs.allwomenstalk.com/chris-brown-to-collaborate-with-justin-bieber/)
-- [Howard K Stern Freed by the Law ...](https://celebs.allwomenstalk.com/howard-k-stern-freed-by-the-law/)
-- [wedding lauren miller rogen](https://celebs.allwomenstalk.com/seth-rogen-bares-his-soul-to-stern/)
 - [Johnny Never to Marry Vanessa ...](https://celebs.allwomenstalk.com/johnny-never-to-marry-vanessa/)
-- [Michael Moore Plays Hero to WikiLeaks Cofounder...](https://celebs.allwomenstalk.com/michael-moore-plays-hero-to-wikileaks-cofounder/)
-- [Ashley Judd Now Treads a Little More Carefully…](https://celebs.allwomenstalk.com/ashley-judd-rape-culture-apology/)
-- [Elton John Surprised by His Royal Invite…](https://celebs.allwomenstalk.com/elton-john-surprised-by-his-royal-invite/)
-- [twitter leann rimes](https://celebs.allwomenstalk.com/leann-rimes-cibrian-tweets-her-happiness/)
 - [LeAnn & Eddie Not Allowed to Party....](https://celebs.allwomenstalk.com/leann-eddie-not-allowed-to-party/)
+- [wedding lauren miller rogen](https://celebs.allwomenstalk.com/seth-rogen-bares-his-soul-to-stern/)
+- [twitter leann rimes](https://celebs.allwomenstalk.com/leann-rimes-cibrian-tweets-her-happiness/)
+- [Michael Moore Plays Hero to WikiLeaks Cofounder...](https://celebs.allwomenstalk.com/michael-moore-plays-hero-to-wikileaks-cofounder/)
+- [Elton John Surprised by His Royal Invite…](https://celebs.allwomenstalk.com/elton-john-surprised-by-his-royal-invite/)
+- [Howard K Stern Freed by the Law ...](https://celebs.allwomenstalk.com/howard-k-stern-freed-by-the-law/)
+- [Ashley Judd Now Treads a Little More Carefully…](https://celebs.allwomenstalk.com/ashley-judd-rape-culture-apology/)
+- [take a risk chris brown](https://celebs.allwomenstalk.com/chris-brown-to-collaborate-with-justin-bieber/)
 - [Mariah’s Just Not There Yet…](https://celebs.allwomenstalk.com/mariahs-just-not-there-yet/)
 - [Simon Cowell Says 'no' to Wife and Kids ...](https://allwomenstalk.com/simon-cowell-says-no-to-wife-and-kids/)
 

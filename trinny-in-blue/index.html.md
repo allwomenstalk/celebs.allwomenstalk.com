@@ -3,7 +3,7 @@ title: "Is Trinny Woodall Hot in Blue?"
 description: "I know I said I can't deal with too much matchy matchy but I don't mind Trinny Woodall 's all blue outfit as she makes the school run in London . Note to…"
 url: "https://celebs.allwomenstalk.com/trinny-in-blue/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Is Trinny Woodall Hot in Blue?
@@ -23,16 +23,16 @@ Was anyone else a fan of the Trinny and Susannah Show?
 
 ## Related Posts
 
-- [kristen dunst](https://celebs.allwomenstalk.com/dunsts-bikini-body/)
 - [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
-- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
 - [season 9 winner american idol](https://celebs.allwomenstalk.com/american-idol-finale-arrivals/)
+- [kristen dunst](https://celebs.allwomenstalk.com/dunsts-bikini-body/)
 - [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
-- [amy poehler pregnant?](https://celebs.allwomenstalk.com/pregnant-poehler-gets-groceries/)
 - [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
-- [jonah hex makeup](https://celebs.allwomenstalk.com/premiere-of-jonah-hex/)
 - [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
 - [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
+- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
+- [amy poehler pregnant?](https://celebs.allwomenstalk.com/pregnant-poehler-gets-groceries/)
+- [jonah hex makeup](https://celebs.allwomenstalk.com/premiere-of-jonah-hex/)
 - [Does Serena Williams Have a Hot Body?](https://celebs.allwomenstalk.com/serenas-day-at-the-beach/)
 - [Kourtney Kardashian's Nude Look- Hot or Not?](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)
 

@@ -3,7 +3,7 @@ title: "Could Ryan and Sandra Be the Flavor of 2011? ..."
 description: "If what you see is what you believe, then Sandra Bullock and Ryan Reynolds are possibly more than just friends. Fresh off the marriage cart, the duo were…"
 url: "https://celebs.allwomenstalk.com/could-ryan-and-sandra-be-the-flavor-of/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Could Ryan and Sandra Be the Flavor of 2011? ...
@@ -26,16 +26,16 @@ Personally, I think Scarlett suited Ryan better, but then again the chemistry th
 
 ## Related Posts
 
+- [Rihanna Wants You to See Everything...](https://celebs.allwomenstalk.com/rihanna-wants-you-to-see-everything/)
+- [An Elke in NY Update.](https://allwomenstalk.com/an-elke-in-ny-update/)
+- [(Somebody's) Hot Friend #2](https://allwomenstalk.com/somebodys-hot-friend-2/)
+- [melissa mccarthy mother](https://lifestyle.allwomenstalk.com/moms-are-talking-with-melissa-mccarthy-over-at-ivorys-the-soap-dish/)
+- [Brit Scientist -- round 2, Date 4 ...](https://allwomenstalk.com/brit-scientist-round-2-date-4/)
 - [The Fabulous Fanning Sisters for W Magazine ...](https://celebs.allwomenstalk.com/the-fabulous-fanning-sisters-for-w-magazine/)
 - [Another Photo Shoot in NY ...](https://allwomenstalk.com/another-photo-shoot-in-ny/)
-- [Brit Scientist -- round 2, Date 4 ...](https://allwomenstalk.com/brit-scientist-round-2-date-4/)
-- [Rihanna Wants You to See Everything...](https://celebs.allwomenstalk.com/rihanna-wants-you-to-see-everything/)
-- [Lady Gaga Goes Country…](https://celebs.allwomenstalk.com/lady-gaga-goes-country/)
-- [melissa mccarthy mother](https://lifestyle.allwomenstalk.com/moms-are-talking-with-melissa-mccarthy-over-at-ivorys-the-soap-dish/)
 - [PHOTO SHOOT: Hello Dollie ...](https://allwomenstalk.com/photo-shoot-hello-dollie/)
-- [(Somebody's) Hot Friend #2](https://allwomenstalk.com/somebodys-hot-friend-2/)
-- [An Elke in NY Update.](https://allwomenstalk.com/an-elke-in-ny-update/)
 - [And Just like That, I'm 19 Entertainment's Bitch a...](https://allwomenstalk.com/and-just-like-that-im-19-entertainments-bitch-a/)
+- [Lady Gaga Goes Country…](https://celebs.allwomenstalk.com/lady-gaga-goes-country/)
 - [If I Could Pick the Cast for the Twilight Movie – ...](https://twilight.allwomenstalk.com/if-i-could-pick-the-cast-for-the-twilight-movie-this-is-who-i-would-pick/)
 - [Mel Rose and Jeremy Piven Are a New Item?](https://allwomenstalk.com/mel-rose-and-jeremy-piven-are-a-new-item/)
 

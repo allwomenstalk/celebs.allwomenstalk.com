@@ -3,7 +3,7 @@ title: "Leslie Nielsen Passes Away at 84 ..."
 description: "Funny man Leslie Nielsen lost his battle with life late Sunday afternoon. The legendary comedian with memorable roles in Airplane! and in The Naked Gun series…"
 url: "https://celebs.allwomenstalk.com/leslie-nielsen-passes-away-at-84/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Leslie Nielsen Passes Away at 84 ...
@@ -28,16 +28,16 @@ Rumack: It's a big building with patients, but that's not important right now.
 
 ## Related Posts
 
-- [dadt pink](https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/)
-- [michael brea](https://celebs.allwomenstalk.com/michael-brea-was-doing-gods-bidding/)
 - [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
-- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
 - [daniello carting](https://celebs.allwomenstalk.com/ramsays-trash-talk/)
-- [The Hobbit Shooting in Jeopardy Once Again...](https://celebs.allwomenstalk.com/the-hobbit-shooting-in-jeopardy-once-again/)
-- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
-- [New Year Bash Wrap-up: Part 2 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-2/)
-- [cool butterflies](https://gardening.allwomenstalk.com/5-cool-butterflies/)
 - [best rags to riches stories](https://celebs.allwomenstalk.com/best-from-rags-to-riches-stories/)
+- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
+- [michael brea](https://celebs.allwomenstalk.com/michael-brea-was-doing-gods-bidding/)
+- [The Hobbit Shooting in Jeopardy Once Again...](https://celebs.allwomenstalk.com/the-hobbit-shooting-in-jeopardy-once-again/)
+- [dadt pink](https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/)
+- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
+- [cool butterflies](https://gardening.allwomenstalk.com/5-cool-butterflies/)
+- [New Year Bash Wrap-up: Part 2 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-2/)
 - [If Only Liberace Could Have Been Here ...](https://allwomenstalk.com/if-only-liberace-could-have-been-here/)
 - [Opera Great Luciano Pavarotti Dead at 71](https://allwomenstalk.com/opera-great-luciano-pavarotti-dead-at-71/)
 

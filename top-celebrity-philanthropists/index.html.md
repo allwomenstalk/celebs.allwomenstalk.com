@@ -3,7 +3,7 @@ title: "8 Top Celebrity Philanthropists That We Love and Adore ..."
 description: "Paul Newman; Angelina Jolie & Brad Pitt; Elton John; George Clooney; Oprah Winfrey"
 url: "https://celebs.allwomenstalk.com/top-celebrity-philanthropists/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 8 Top Celebrity Philanthropists That We Love and Adore ...
@@ -62,16 +62,16 @@ It could be said that celebrities can afford to give money away, but let's give 
 
 ## Related Posts
 
+- [hans epprecht](https://money.allwomenstalk.com/people-who-were-named-as-new-billionaires-in/)
+- [jason lee child name](https://celebs.allwomenstalk.com/awesome-celebrity-baby-names/)
+- [celebs who don't age](https://celebs.allwomenstalk.com/spookily-youthful-celebs-who-never-age/)
+- [celebrity makeovers](https://celebs.allwomenstalk.com/amazing-celebrity-makeovers-that-make-great-inspiration/)
+- [alexsandra wright son](https://celebs.allwomenstalk.com/surprising-celebrity-men-whove-fathered-a-love-child/)
 - [hollywood actress with best figure](https://movies.allwomenstalk.com/top-actors-with-the-hottest-bodies/)
-- [celebrities who lost it all to drugs](https://celebs.allwomenstalk.com/celebrities-that-turned-their-life-around-after-using-drugs/)
 - [famous note](https://money.allwomenstalk.com/interesting-famous-people-on-banknotes-around-the-world/)
 - [most elegant celebrities](https://celebs.allwomenstalk.com/most-stylish-celebrity-moms-to-be-that-we-love/)
 - [emily osment plastic surgery](https://celebs.allwomenstalk.com/celebrities-who-look-like-other-celebrities-see-it-to-believe-it/)
-- [celebs who don't age](https://celebs.allwomenstalk.com/spookily-youthful-celebs-who-never-age/)
-- [alexsandra wright son](https://celebs.allwomenstalk.com/surprising-celebrity-men-whove-fathered-a-love-child/)
-- [celebrity makeovers](https://celebs.allwomenstalk.com/amazing-celebrity-makeovers-that-make-great-inspiration/)
-- [jason lee child name](https://celebs.allwomenstalk.com/awesome-celebrity-baby-names/)
-- [hans epprecht](https://money.allwomenstalk.com/people-who-were-named-as-new-billionaires-in/)
+- [celebrities who lost it all to drugs](https://celebs.allwomenstalk.com/celebrities-that-turned-their-life-around-after-using-drugs/)
 - [8 Most down to Earth Celebrities ...](https://celebs.allwomenstalk.com/most-down-to-earth-celebrities/)
 - [7 Awesomely Impressive Celebrity Entrepreneurs ...](https://celebs.allwomenstalk.com/awesomely-impressive-celebrity-entrepreneurs/)
 

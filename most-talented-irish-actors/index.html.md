@@ -3,7 +3,7 @@ title: "8 Most Talented Irish Actors ..."
 description: "Colin Farrell; Brendan Gleeson; Liam Neeson; Cillian Murphy; Jonathan Rhys Meyers"
 url: "https://celebs.allwomenstalk.com/most-talented-irish-actors/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 8 Most Talented Irish Actors ...
@@ -46,16 +46,16 @@ This collection of excellent Irish actors should show how much talent the Emeral
 
 ## Related Posts
 
+- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
+- [taurus celebrities male rappers](https://movies.allwomenstalk.com/rappers-turned-actors/)
 - [worst relationship advice](https://celebs.allwomenstalk.com/celebrities-whod-give-you-the-worst-relationship-advice-ever/)
-- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
-- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
-- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
-- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
-- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
 - [famous tv show families](https://movies.allwomenstalk.com/famous-tv-families/)
 - [engaged celebrities](https://wedding.allwomenstalk.com/recently-engaged-celebrities/)
-- [taurus celebrities male rappers](https://movies.allwomenstalk.com/rappers-turned-actors/)
-- [role models for teenagers](https://celebs.allwomenstalk.com/best-tv-teen-role-models/)
+- [who looks like cillian murphy](https://lifestyle.allwomenstalk.com/famous-introverts/)
+- [celebrity overexposure](https://celebs.allwomenstalk.com/overexposed-celebrities-im-sick-of/)
+- [best celebrity marriages](https://celebs.allwomenstalk.com/long-lasting-celebrity-marriages/)
+- [when love crossed over](https://movies.allwomenstalk.com/movie-stars-that-crossed-over-to-tv/)
+- [teen role model](https://celebs.allwomenstalk.com/good-celebrity-teen-role-models/)
 - [8 Enduring Celebrity Myths ...](https://celebs.allwomenstalk.com/enduring-celebrity-myths/)
 - [8 Most down to Earth Celebrities ...](https://celebs.allwomenstalk.com/most-down-to-earth-celebrities/)
 

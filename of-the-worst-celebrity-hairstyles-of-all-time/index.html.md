@@ -3,7 +3,7 @@ title: "9 of the Worst Celebrity Hairstyles of All Time ..."
 description: "Miley Cyrus; Lady Gaga; Scarlett Johansson; Pamela Anderson; Nicole Richie"
 url: "https://celebs.allwomenstalk.com/of-the-worst-celebrity-hairstyles-of-all-time/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 9 of the Worst Celebrity Hairstyles of All Time ...
@@ -68,15 +68,15 @@ Even celebrities can have bad hair days, so the next time you're feeling blue ab
 
 ## Related Posts
 
-- [hairstyles for bad hair day](https://hair.allwomenstalk.com/simple-hairstyles-for-bad-hair-days/)
 - [male ombre long hair](https://hair.allwomenstalk.com/celebrity-hairstyles-we-love/)
 - [librarian hairstyles](https://hair.allwomenstalk.com/beautiful-and-stylish-hair-dos-to-give-you-a-whole-new-look/)
-- [hairstyles for college](https://hair.allwomenstalk.com/easy-hairstyles-for-college-when-youre-in-a-hurry/)
-- [different ways to wear short hair](https://hair.allwomenstalk.com/ways-to-rock-short-hair-like-a-fierce-diva/)
-- [chopsticks design haircut](https://hair.allwomenstalk.com/temporary-hair-accessories-to-glam-up-your-look/)
-- [rockstar hairstyle men](https://hair.allwomenstalk.com/awesome-mens-hairstyles-that-we-adore/)
-- [new hairstyle 2023](https://hair.allwomenstalk.com/reasons-to-change-your-hairstyle/)
+- [hairstyles for bad hair day](https://hair.allwomenstalk.com/simple-hairstyles-for-bad-hair-days/)
 - [hairstyles for a festival](https://hair.allwomenstalk.com/adorable-hairstyles-for-music-festivals-that-anyone-can-rock/)
+- [different ways to wear short hair](https://hair.allwomenstalk.com/ways-to-rock-short-hair-like-a-fierce-diva/)
+- [hairstyles for college](https://hair.allwomenstalk.com/easy-hairstyles-for-college-when-youre-in-a-hurry/)
+- [chopsticks design haircut](https://hair.allwomenstalk.com/temporary-hair-accessories-to-glam-up-your-look/)
+- [new hairstyle 2023](https://hair.allwomenstalk.com/reasons-to-change-your-hairstyle/)
+- [rockstar hairstyle men](https://hair.allwomenstalk.com/awesome-mens-hairstyles-that-we-adore/)
 - [how to make long hair appear short](https://hair.allwomenstalk.com/hairstyles-that-make-long-hair-look-short/)
 - [9 Wedding Hairdos That Look Spectacular ...](https://wedding.allwomenstalk.com/9-wedding-hairdos-that-look-spectacular/)
 - [7 Funkiest Celebrity Hairstyles ...](https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/)

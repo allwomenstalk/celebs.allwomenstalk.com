@@ -3,7 +3,7 @@ title: "How Hot is Brooklyn Decker's Body?"
 description: "Okay, that's a rhetoric. The answer is obviously VERY! Here's Brooklyn Decker filming a scene for the movie 'Just Go With It' in Maui . Look at those legs!…"
 url: "https://celebs.allwomenstalk.com/brooklyns-bikini-bod/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # How Hot is Brooklyn Decker's Body?
@@ -32,15 +32,15 @@ Jennifer Aniston, Nicole Kidman and now Brooklyn...how many gorgeous women does 
 
 ## Related Posts
 
-- [liv tyler tights](https://celebs.allwomenstalk.com/liv-hails-and-waits/)
-- [paris stylo primped previous](https://celebs.allwomenstalk.com/szohr-in-soho/)
-- [brigitte nielsen height in feet](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
 - [6 Photos of Holmes and Her Girls ...](https://celebs.allwomenstalk.com/holmes-and-her-girls/)
-- [3 Photos of McConaughey in a Shirt and Tie ...](https://celebs.allwomenstalk.com/mcconaughey-in-a-shirt-and-tie/)
-- [27 Photos of "the a-Team" Premiere ...](https://celebs.allwomenstalk.com/the-a-team-premiere/)
-- [shakira hottest](https://celebs.allwomenstalk.com/shakira-stretches-it-out/)
-- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
+- [paris stylo primped previous](https://celebs.allwomenstalk.com/szohr-in-soho/)
 - [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
+- [27 Photos of "the a-Team" Premiere ...](https://celebs.allwomenstalk.com/the-a-team-premiere/)
+- [liv tyler tights](https://celebs.allwomenstalk.com/liv-hails-and-waits/)
+- [3 Photos of McConaughey in a Shirt and Tie ...](https://celebs.allwomenstalk.com/mcconaughey-in-a-shirt-and-tie/)
+- [shakira hottest](https://celebs.allwomenstalk.com/shakira-stretches-it-out/)
+- [brigitte nielsen height in feet](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
+- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
 - [entourage series 7](https://celebs.allwomenstalk.com/season-7-premiere-of-entourage/)
 - [Does Serena Williams Have a Hot Body?](https://celebs.allwomenstalk.com/serenas-day-at-the-beach/)
 - [Kourtney Kardashian's Nude Look- Hot or Not?](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)

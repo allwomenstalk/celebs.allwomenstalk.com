@@ -3,7 +3,7 @@ title: "7 Photos of Gainsbourg's Revealing Swim ..."
 description: "Actress Charlotte Gainsbourg wears a revealing red bathing suit as she swims at the Eden Roc hotel. City: Cap d'Antibes"
 url: "https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Photos of Gainsbourg's Revealing Swim ...
@@ -27,16 +27,16 @@ City: [Cap d'Antibes](https://celebs.allwomenstalk.com/tag/cap-d%27antibes/)
 
 ## Related Posts
 
+- [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
 - [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
-- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
+- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
 - [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
+- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
+- [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
+- [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
 - [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
 - [season 9 winner american idol](https://celebs.allwomenstalk.com/american-idol-finale-arrivals/)
 - [jonah hex makeup](https://celebs.allwomenstalk.com/premiere-of-jonah-hex/)
-- [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
-- [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
-- [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
-- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
 - [14 Photos of Nielsen's Beach Pose ...](https://celebs.allwomenstalk.com/nielsens-beach-pose/)
 - [7 Photos of Rihanna's Toned Legs ...](https://celebs.allwomenstalk.com/rihannas-toned-legs/)
 

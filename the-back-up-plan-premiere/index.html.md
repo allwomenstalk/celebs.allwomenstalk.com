@@ -3,7 +3,7 @@ title: "32 Photos of \"the Back-up Plan\" Premiere ..."
 description: "Jennifer Lopez hasn't had a movie in what, four years? She's finally back with romantic comedy \"Back up Plan\" that centers around a woman who conceives twins…"
 url: "https://celebs.allwomenstalk.com/the-back-up-plan-premiere/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 32 Photos of "the Back\-up Plan" Premiere ...
@@ -101,14 +101,14 @@ As always, tell me who your picks for best and worst dressed are!
 
 ## Related Posts
 
-- [kourtney kardashian mude](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)
-- [ringless finger](https://celebs.allwomenstalk.com/winslets-ringless-finger/)
-- [yasmine zeroc](https://celebs.allwomenstalk.com/camilla-gets-a-push/)
 - [amandah dominic](https://celebs.allwomenstalk.com/amanda-and-dominic-check-in/)
+- [yasmine zeroc](https://celebs.allwomenstalk.com/camilla-gets-a-push/)
 - [emma thompson photos](https://celebs.allwomenstalk.com/5-photos-of-emma-in-london/)
-- [serena william hot](https://celebs.allwomenstalk.com/serenas-day-at-the-beach/)
 - [niecy nash photos](https://celebs.allwomenstalk.com/nash-wears-yellow-on-live/)
+- [ringless finger](https://celebs.allwomenstalk.com/winslets-ringless-finger/)
 - [selena gomez red lips](https://celebs.allwomenstalk.com/selenas-fashion-line/)
+- [kourtney kardashian mude](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)
+- [serena william hot](https://celebs.allwomenstalk.com/serenas-day-at-the-beach/)
 - [color le stylo emerald conquest](https://celebs.allwomenstalk.com/karas-poor-fit/)
 - [kristen stewart in the runaways](https://celebs.allwomenstalk.com/9-photos-of-kristen-arrives/)
 - [36 Photos of the "GLEE" Spring Premiere Soiree ...](https://celebs.allwomenstalk.com/glee-premiere/)

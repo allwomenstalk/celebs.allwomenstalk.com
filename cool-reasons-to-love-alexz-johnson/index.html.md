@@ -3,7 +3,7 @@ title: "7 Reasons Why Alexz Johnson Is Still the Indie Queen You Need to Be List
 description: "The Instant Star Legacy; She Has a Deep Connection With Her Fans; Her Success as an Independent Artist; She Radiates Authenticity and Positivity"
 url: "https://celebs.allwomenstalk.com/cool-reasons-to-love-alexz-johnson/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Reasons Why Alexz Johnson Is Still the Indie Queen You Need to Be Listening To
@@ -51,12 +51,12 @@ Well, there you have it! These are just seven of the many reasons why Alexz John
 
 - [phoebe tonkin skincare](https://celebs.allwomenstalk.com/awesome-reasons-to-love-phoebe-tonkin/)
 - [chloe moretz smoking](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-chloe-moretz/)
-- [stephen fry prison sentence](https://celebs.allwomenstalk.com/reasons-to-love-stephen-fry/)
 - [is anne hathaway nice](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-anne-hathaway/)
+- [stephen fry prison sentence](https://celebs.allwomenstalk.com/reasons-to-love-stephen-fry/)
+- [should i watch once upon a time](https://movies.allwomenstalk.com/awesome-reasons-why-you-should-binge-watch-once-upon-a-time/)
 - [two kinds amy tan story](https://books.allwomenstalk.com/reasons-to-read-amy-tan/)
 - [where to watch riot](https://movies.allwomenstalk.com/awesome-reasons-to-watch-riot-on-fox/)
 - [is twd a good show](https://movies.allwomenstalk.com/reasons-to-watch-the-walking-dead/)
-- [should i watch once upon a time](https://movies.allwomenstalk.com/awesome-reasons-why-you-should-binge-watch-once-upon-a-time/)
 - [agents of shield first episode](https://movies.allwomenstalk.com/reasons-why-marvel-agents-of-shield-is-the-greatest-show/)
 - [jennifer lopez why is she famous](https://celebs.allwomenstalk.com/reasons-to-love-jennifer-lopez-even-now/)
 - [10 Reasons to Love Jennifer Aniston ...](https://allwomenstalk.com/10-reasons-to-love-jennifer-aniston/)

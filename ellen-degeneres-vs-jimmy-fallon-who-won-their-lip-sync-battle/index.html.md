@@ -3,7 +3,7 @@ title: "Ellen Degeneres VS Jimmy Fallon: Who Won Their Lip Sync Battle?"
 description: "Ellen DeGeneres and Jimmy Fallon are the two most lovable talk show hosts in America. They're both adorable, hysterical, and incredibly sweet--so it's about…"
 url: "https://celebs.allwomenstalk.com/ellen-degeneres-vs-jimmy-fallon-who-won-their-lip-sync-battle/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Ellen Degeneres VS Jimmy Fallon: Who Won Their Lip Sync Battle?
@@ -18,16 +18,16 @@ We already knew that they were both talented, and this video proves it! Whose pe
 
 ## Related Posts
 
-- [pulitzer prize 2016](https://books.allwomenstalk.com/who-won-pulitzer-prizes-in/)
-- [worlds highest paid models](https://celebs.allwomenstalk.com/who-are-the-worlds-highest-paid-models-in/)
-- [couple fashion editorial](https://celebs.allwomenstalk.com/are-these-the-most-stylish-couples-of-all-time/)
-- [Oscars - Jennifer and Leo](https://allwomenstalk.com/oscars-jennifer-and-leo/)
-- [Sasha Goes for Black Accessories @ the Blog Awards](https://allwomenstalk.com/sasha-goes-for-black-accessories-the-blog-awards/)
 - [drinking game with boyfriend](https://lifestyle.allwomenstalk.com/play-this-drinking-game-during-the-oscars/)
-- [pulitzer prize winners 2017](https://books.allwomenstalk.com/check-out-the-awesome-pulitzer-prize-winners-of/)
+- [couple fashion editorial](https://celebs.allwomenstalk.com/are-these-the-most-stylish-couples-of-all-time/)
+- [Sasha Goes for Black Accessories @ the Blog Awards](https://allwomenstalk.com/sasha-goes-for-black-accessories-the-blog-awards/)
+- [pulitzer prize 2016](https://books.allwomenstalk.com/who-won-pulitzer-prizes-in/)
 - ['year of the Dog' - Hollywood Premiere!](https://allwomenstalk.com/year-of-the-dog-hollywood-premiere/)
+- [worlds highest paid models](https://celebs.allwomenstalk.com/who-are-the-worlds-highest-paid-models-in/)
+- [pulitzer prize winners 2017](https://books.allwomenstalk.com/check-out-the-awesome-pulitzer-prize-winners-of/)
 - [blair red dress paris](https://movies.allwomenstalk.com/the-screens-best-dressed-students/)
 - [42nd Annual Juno Awards ...](https://allwomenstalk.com/42nd-annual-juno-awards/)
+- [Oscars - Jennifer and Leo](https://allwomenstalk.com/oscars-jennifer-and-leo/)
 - [10 Same Celebrity Outfits – Who Wore It Better ..?](https://celebs.allwomenstalk.com/same-celebrity-outfits-who-wore-it-better/)
 - [Dolly Parton Vs. Stevie Wonder Mashup!](https://allwomenstalk.com/dolly-parton-vs-stevie-wonder-mashup/)
 

@@ -3,7 +3,7 @@ title: "Who Was Best Dressed at the \"Sex and the City 2\" in London?"
 description: "Check out photos from the UK premiere of \"Sex and the City 2\" at the Odeon Leicester Square. Of course a Sex and the City premiere had to be full of fabulous…"
 url: "https://celebs.allwomenstalk.com/sex-and-the-city-2-in-london/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Who Was Best Dressed at the "Sex and the City 2" in London?
@@ -69,16 +69,16 @@ I can't wait to watch the ladies in action! Has anyone seen the movie yet??
 
 ## Related Posts
 
-- [71 Photos of AmfAR Party ...](https://celebs.allwomenstalk.com/amfar-party/)
-- [A Wide Ranging Soul Train Awards ...](https://celebs.allwomenstalk.com/a-wide-ranging-soul-train-awards/)
-- [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
 - [celebrities who turned down knighthood](https://celebs.allwomenstalk.com/7-people-who-have-refused-a-major-award/)
-- [inception photos](https://celebs.allwomenstalk.com/inception-premiere/)
-- [96 Photos of 2010 MTV Video Music Awards - Arrival...](https://celebs.allwomenstalk.com/mtv-video-music-awards-arrivals/)
+- [71 Photos of AmfAR Party ...](https://celebs.allwomenstalk.com/amfar-party/)
 - [who wore it better celebrities](https://celebs.allwomenstalk.com/same-celebrity-outfits-who-wore-it-better/)
-- [2010 Hollywood Style Awards ...](https://celebs.allwomenstalk.com/hollywood-style-awards/)
-- [vail bloom feet](https://celebs.allwomenstalk.com/easy-a-premiere/)
+- [inception photos](https://celebs.allwomenstalk.com/inception-premiere/)
 - [is charlie st cloud based on a true story](https://celebs.allwomenstalk.com/charlie-st-cloud-world-premiere/)
+- [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
+- [96 Photos of 2010 MTV Video Music Awards - Arrival...](https://celebs.allwomenstalk.com/mtv-video-music-awards-arrivals/)
+- [A Wide Ranging Soul Train Awards ...](https://celebs.allwomenstalk.com/a-wide-ranging-soul-train-awards/)
+- [vail bloom feet](https://celebs.allwomenstalk.com/easy-a-premiere/)
+- [2010 Hollywood Style Awards ...](https://celebs.allwomenstalk.com/hollywood-style-awards/)
 - [Pick Best Dressed at the "Kick-Ass" Premiere in L....](https://celebs.allwomenstalk.com/kick-ass-premiere/)
 - [Who Was the Best Dressed at the "Clash of the Tita...](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
 

@@ -3,7 +3,7 @@ title: "Joseph Gordon-Levitt Calls Himself 'Male Feminist' ..."
 description: "source: thedailybeast.com Joseph has always labeled himself a \"male feminist\" and he credits his parents for teaching him about the history of feminism…"
 url: "https://celebs.allwomenstalk.com/joseph-gordon-levitt-calls-himself-male-feminist/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Joseph Gordon\-Levitt Calls Himself 'Male Feminist' ...
@@ -15,16 +15,16 @@ He then added, "There’s a long, long history of women suffering abuse, injusti
 
 ## Related Posts
 
-- [Demi Lovato: Best Tour Photos ...](https://celebs.allwomenstalk.com/demi-lovato-best-tour-photos/)
 - [The Bump Don't Lie: Shakira's Expecting Another Ba...](https://celebs.allwomenstalk.com/the-bump-dont-lie-shakiras-expecting-another-baby/)
 - [Zoe Saldana Announces Pregnancy While Supporting A...](https://celebs.allwomenstalk.com/zoe-saldana-announces-pregnancy-while-supporting-als/)
-- [vanessa dunham](https://celebs.allwomenstalk.com/new-girls-trailer-will-make-miss-having-lena-dunham-on-your-tv/)
 - [You Won't Stop Laughing at This Woman's Impression...](https://funny.allwomenstalk.com/you-wont-stop-laughing-at-this-womans-impressions-of-celebs-stuck-in-traffic/)
-- [Jennifer Lawrence's Empowering Response to Her Lea...](https://celebs.allwomenstalk.com/jennifer-lawrences-empowering-response-to-her-leaked-photos/)
-- [jennifer lawrence cake](https://desserts.allwomenstalk.com/watch-jennifer-lawrence-reacts-to-seeing-the-life-size-katniss-cake/)
-- [You Can Now Live in the 'Breakfast at Tiffany's' T...](https://lifestyle.allwomenstalk.com/you-can-now-live-in-the-breakfast-at-tiffanys-townhouse/)
-- [katy perry glitter](https://celebs.allwomenstalk.com/katy-perrys-glittery-super-bowl-plans-have-got-me-hyped-for-halftime/)
 - [#AlexFromTarget Makes His Way to the Ellen DeGener...](https://teen.allwomenstalk.com/alexfromtarget-makes-his-way-to-the-ellen-degeneres-show/)
+- [jennifer lawrence cake](https://desserts.allwomenstalk.com/watch-jennifer-lawrence-reacts-to-seeing-the-life-size-katniss-cake/)
+- [katy perry glitter](https://celebs.allwomenstalk.com/katy-perrys-glittery-super-bowl-plans-have-got-me-hyped-for-halftime/)
+- [You Can Now Live in the 'Breakfast at Tiffany's' T...](https://lifestyle.allwomenstalk.com/you-can-now-live-in-the-breakfast-at-tiffanys-townhouse/)
+- [Demi Lovato: Best Tour Photos ...](https://celebs.allwomenstalk.com/demi-lovato-best-tour-photos/)
+- [vanessa dunham](https://celebs.allwomenstalk.com/new-girls-trailer-will-make-miss-having-lena-dunham-on-your-tv/)
+- [Jennifer Lawrence's Empowering Response to Her Lea...](https://celebs.allwomenstalk.com/jennifer-lawrences-empowering-response-to-her-leaked-photos/)
 - [Olivia Wanted Tron Character to Be Androgynous ...](https://celebs.allwomenstalk.com/olivia-wanted-tron-character-to-be-androgynous/)
 - [Michael Moore Plays Hero to WikiLeaks Cofounder...](https://celebs.allwomenstalk.com/michael-moore-plays-hero-to-wikileaks-cofounder/)
 

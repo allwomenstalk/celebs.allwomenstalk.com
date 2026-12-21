@@ -3,7 +3,7 @@ title: "14 Photos of Nielsen's Beach Pose ..."
 description: "Brigitte Nielsen and husband, Mattia Dessi soak up the sun, pose for photos and shower each other with kisses while vacationing at Club 55 with their dogs…"
 url: "https://celebs.allwomenstalk.com/nielsens-beach-pose/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 14 Photos of Nielsen's Beach Pose ...
@@ -41,16 +41,16 @@ City: [Saint-Tropez](https://celebs.allwomenstalk.com/tag/saint-tropez/)
 
 ## Related Posts
 
-- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
-- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
-- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
-- [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
-- [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
-- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
-- [season 9 winner american idol](https://celebs.allwomenstalk.com/american-idol-finale-arrivals/)
-- [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
 - [shauna sand bikini](https://celebs.allwomenstalk.com/lifes-a-beach-for-shauna-sand/)
+- [gordon ramsay topless](https://celebs.allwomenstalk.com/ramsay-spots-a-nudist/)
+- [8 Photos of Miley Makes an Appearance ...](https://celebs.allwomenstalk.com/miley-makes-an-appearance/)
+- [nip slip on plane](https://celebs.allwomenstalk.com/genevieves-nip-slip/)
+- [elisabetta canalis bikini](https://celebs.allwomenstalk.com/elisabetta-canalis-shows-off-her-ass-ets/)
+- [kelly brook tight dress](https://celebs.allwomenstalk.com/kellys-tight-dress/)
 - [trinny woodall height](https://celebs.allwomenstalk.com/trinny-in-blue/)
+- [fergies sister](https://celebs.allwomenstalk.com/fergie-hears-wedding-bells/)
+- [nicole kidman swim](https://celebs.allwomenstalk.com/gainsbourgs-revealing-swim/)
+- [season 9 winner american idol](https://celebs.allwomenstalk.com/american-idol-finale-arrivals/)
 - [14 Photos of 2010 National Movie Awards ...](https://celebs.allwomenstalk.com/national-movie-awards/)
 - [38 Photos of CBS Summer Press Tour Party ...](https://celebs.allwomenstalk.com/cbs-summer-press-tour-party/)
 

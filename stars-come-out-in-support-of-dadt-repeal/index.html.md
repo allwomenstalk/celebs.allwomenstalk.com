@@ -3,7 +3,7 @@ title: "Stars Come out in Support of DADT Repeal ..."
 description: "One of the more publicly homophobic government policies was repealed yesterday and a lot of celebrity voices were heard all over the Twitterverse cheering the…"
 url: "https://celebs.allwomenstalk.com/stars-come-out-in-support-of-dadt-repeal/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Stars Come out in Support of DADT Repeal ...
@@ -22,16 +22,16 @@ Various other stars including Neil Patrick Harris, Kathy Griffin, Sophia Bush (f
 
 ## Related Posts
 
-- [amazing butterflies](https://gardening.allwomenstalk.com/5-amazing-butterflies/)
-- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
-- [Larry King Live Ends after 25 Years ...](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
-- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
-- [rare and unusual types of phobias](https://health.allwomenstalk.com/extraordinary-rare-phobias-and-their-meaning/)
-- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
 - [charlie lifestyle](https://celebs.allwomenstalk.com/this-is-charlies-lifestyle-and-it-is-what-it-is/)
-- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
-- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
 - [mythbusters obama](https://celebs.allwomenstalk.com/obama-on-mythbusters/)
+- [favorite vines](https://gardening.allwomenstalk.com/5-of-my-favorite-vines/)
+- [rare and unusual types of phobias](https://health.allwomenstalk.com/extraordinary-rare-phobias-and-their-meaning/)
+- [awesome birds](https://gardening.allwomenstalk.com/5-awesome-birds/)
+- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
+- [7 People Who Shouldn't Have Been Assassinated ...](https://celebs.allwomenstalk.com/7-people-who-shouldnt-have-been-assassinated/)
+- [Larry King Live Ends after 25 Years ...](https://celebs.allwomenstalk.com/larry-king-live-ends-after-25-years/)
+- [amazing butterflies](https://gardening.allwomenstalk.com/5-amazing-butterflies/)
+- [New Year Bash Wrap-up: Part 1 ...](https://celebs.allwomenstalk.com/new-year-bash-wrap-up-part-1/)
 - [The Exes ...](https://allwomenstalk.com/the-exes/)
 - [Star Sightings at the Sundance Film Festival, Janu...](https://allwomenstalk.com/star-sightings-at-the-sundance-film-festival-january-18-22/)
 

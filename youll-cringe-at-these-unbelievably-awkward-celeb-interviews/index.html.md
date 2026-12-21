@@ -3,7 +3,7 @@ title: "You'll Cringe at These Unbelievably Awkward Celeb Interviews ..."
 description: "Cara Delevingne; Mila Kunis and Justin Timberlake; Mila Kunis; Taylor Swift; Jennifer Lawrence"
 url: "https://celebs.allwomenstalk.com/youll-cringe-at-these-unbelievably-awkward-celeb-interviews/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # You'll Cringe at These Unbelievably Awkward Celeb Interviews ...
@@ -40,16 +40,16 @@ The awkwardness starts towards the end of this interview, when Robert makes it c
 
 ## Related Posts
 
-- [2018 coachella headliners](https://music.allwomenstalk.com/coachella-headliners/)
-- [lyia liu](https://fitness.allwomenstalk.com/celebrities-who-wear-waist-trainers/)
-- [20 under 20](https://teen.allwomenstalk.com/most-influential-people-under-20/)
-- [jamie dornan modeling](https://celebs.allwomenstalk.com/little-known-facts-about-jamie-dornan/)
-- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
-- [most famous child actors](https://celebs.allwomenstalk.com/child-stars-who-changed-dramatically/)
-- [pictures of hollywood actors](https://movies.allwomenstalk.com/hottest-hollywood-actors-of-all-time/)
 - [was joan crawford beautiful](https://movies.allwomenstalk.com/classic-hollywood-stars/)
-- [harry potter cast oliver wood](https://celebs.allwomenstalk.com/where-the-supporting-harry-potter-cast-is-now/)
+- [pictures of hollywood actors](https://movies.allwomenstalk.com/hottest-hollywood-actors-of-all-time/)
 - [male us actors](https://movies.allwomenstalk.com/hottest-male-voice-actors/)
+- [2018 coachella headliners](https://music.allwomenstalk.com/coachella-headliners/)
+- [20 under 20](https://teen.allwomenstalk.com/most-influential-people-under-20/)
+- [hot dubai prince](https://love.allwomenstalk.com/hot-princes-who-are-still-eligible/)
+- [lyia liu](https://fitness.allwomenstalk.com/celebrities-who-wear-waist-trainers/)
+- [harry potter cast oliver wood](https://celebs.allwomenstalk.com/where-the-supporting-harry-potter-cast-is-now/)
+- [most famous child actors](https://celebs.allwomenstalk.com/child-stars-who-changed-dramatically/)
+- [jamie dornan modeling](https://celebs.allwomenstalk.com/little-known-facts-about-jamie-dornan/)
 - [25 Most Messed up Celebrities ...](https://celebs.allwomenstalk.com/25-most-messed-up-celebrities/)
 - [7 Greatly Astonishing Celebrity Scandals ...](https://celebs.allwomenstalk.com/greatly-astonishing-celebrity-scandals/)
 

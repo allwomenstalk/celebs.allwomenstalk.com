@@ -3,7 +3,7 @@ title: "7 Funkiest Celebrity Hairstyles ..."
 description: "Lady Gaga Everyday; Pink's Pretty in Pink Hair; Amy Winehouse's Beehive; Kelly Osbourne's Lavender Locks; Rihanna's Fire Red 'Hawk"
 url: "https://celebs.allwomenstalk.com/7-funkiest-celebrity-hairstyles/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Funkiest Celebrity Hairstyles ...
@@ -44,16 +44,16 @@ Top Photo Credit: [HouseofCole](https://www.flickr.com/photos/houseofcole/430380
 
 ## Related Posts
 
-- [princess hairstyle for little girl](https://hair.allwomenstalk.com/great-blogs-on-hairstyles-for-little-girls/)
+- [cute ponytails](https://hair.allwomenstalk.com/ponytails-that-look-adorable/)
+- [balayage hair](https://hair.allwomenstalk.com/top-celebrity-hair-styles-of-today/)
+- [rock short hair](https://hair.allwomenstalk.com/ways-to-rock-a-pixie-cut/)
 - [wings in your hair](https://hair.allwomenstalk.com/pretty-things-for-your-hair-from-mod-cloth/)
 - [celebrity haircuts](https://hair.allwomenstalk.com/fabulous-celebrity-hair-cuts/)
-- [elegantly fashionable](https://hair.allwomenstalk.com/elegantly-fashionable-ways-to-style-your-curly-hair/)
-- [rock short hair](https://hair.allwomenstalk.com/ways-to-rock-a-pixie-cut/)
-- [balayage hair](https://hair.allwomenstalk.com/top-celebrity-hair-styles-of-today/)
-- [cute ponytails](https://hair.allwomenstalk.com/ponytails-that-look-adorable/)
 - [ochre 7 comic](https://hair.allwomenstalk.com/7-ways-to-jazz-up-your-hair-color/)
-- [paris le smoky blinged and brilliant](https://hair.allwomenstalk.com/enchantingly-creative-ponytail-hair-styles/)
+- [princess hairstyle for little girl](https://hair.allwomenstalk.com/great-blogs-on-hairstyles-for-little-girls/)
 - [hairstyles for school trip](https://hair.allwomenstalk.com/7-fun-hairstyles-for-school/)
+- [paris le smoky blinged and brilliant](https://hair.allwomenstalk.com/enchantingly-creative-ponytail-hair-styles/)
+- [elegantly fashionable](https://hair.allwomenstalk.com/elegantly-fashionable-ways-to-style-your-curly-hair/)
 - [7 Classic Hairstyles to Try ...](https://hair.allwomenstalk.com/7-classic-hairstyles-to-try/)
 - [10 Hottest Celebrity Hairstyles ...](https://hair.allwomenstalk.com/hottest-celebrity-hairstyles/)
 

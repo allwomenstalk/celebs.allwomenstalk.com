@@ -3,7 +3,7 @@ title: "Pick Best Dressed at the \"Kick-Ass\" Premiere in L.a ..."
 description: "While I love to ogle at beautiful celebrities and their gorgeous attire, I will never pass on an opportunity to criticize them if they deserve it. Premiere…"
 url: "https://celebs.allwomenstalk.com/kick-ass-premiere/"
 category: "celebs"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Pick Best Dressed at the "Kick\-Ass" Premiere in L.a ...
@@ -23,16 +23,16 @@ And the Best Dressed in my opinion was Chloe followed by a very close Nicky Hilt
 
 ## Related Posts
 
-- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-on-tour-premiere/)
-- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-the-tree-premiere/)
 - [2010 mtv movie awards](https://celebs.allwomenstalk.com/mtv-movie-awards/)
-- [mary lynn rajskub net worth](https://celebs.allwomenstalk.com/primetime-creative-arts-emmy-awards/)
-- [newnownext awards](https://celebs.allwomenstalk.com/newnownext-awards/)
-- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-robin-hood-premiere/)
-- [jane march clash of the titans](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
-- [twilight movie photos](https://celebs.allwomenstalk.com/the-twilight-saga-eclipse-premiere/)
-- [10 Photos of "Raavan" Premiere ...](https://celebs.allwomenstalk.com/raavan-premiere/)
 - [scott pilgrim pictures](https://celebs.allwomenstalk.com/scott-pilgrim-vs-the-world-premiere/)
+- [mary lynn rajskub net worth](https://celebs.allwomenstalk.com/primetime-creative-arts-emmy-awards/)
+- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-the-tree-premiere/)
+- [10 Photos of "Raavan" Premiere ...](https://celebs.allwomenstalk.com/raavan-premiere/)
+- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-on-tour-premiere/)
+- [cannes film festival 2010](https://celebs.allwomenstalk.com/cannes-film-festival-robin-hood-premiere/)
+- [newnownext awards](https://celebs.allwomenstalk.com/newnownext-awards/)
+- [twilight movie photos](https://celebs.allwomenstalk.com/the-twilight-saga-eclipse-premiere/)
+- [jane march clash of the titans](https://celebs.allwomenstalk.com/clash-of-the-titans-premieres-in-london/)
 - [Pick the Best and Worst Dressed at the "Clash of t...](https://celebs.allwomenstalk.com/clash-of-the-titans-premiere/)
 - [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
 
