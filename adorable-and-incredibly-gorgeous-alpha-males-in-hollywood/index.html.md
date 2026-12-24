@@ -1,12 +1,12 @@
 ---
-title: "9 Adorable and Incredibly Gorgeous Alpha Males in Hollywood ..."
-description: "Brad Pitt; George Clooney; Robert De Niro; Jack Nicholson; Pierce Brosnan"
+title: "9 Adorable and Incredibly Gorgeous Alpha Males in Hollywood"
+description: "Hollywood Men are changing in terms of what kinds of guys are popular and what kinds aren’t."
 url: "https://celebs.allwomenstalk.com/adorable-and-incredibly-gorgeous-alpha-males-in-hollywood/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Adorable and Incredibly Gorgeous Alpha Males in Hollywood ...
+# 9 Adorable and Incredibly Gorgeous Alpha Males in Hollywood
 
 Hollywood Men are changing in terms of what kinds of guys are popular and what kinds aren’t. Lately, many magazines and tabloid shows have been declaring the death of alpha males in favor of beta males, like Jason Segel, Michael Cera, and Jonah Hill. Don’t get me wrong, I’m all over that – I’d marry Jason Segel tomorrow, if he … knew my name, you know, and the Better Half wasn’t in the picture. Still, there are a lot of Hollywood men with alpha tendencies who still deserve lots of props. So, let’s take a look at some of the most adorable and incredibly gorgeous alpha males in La La Land, and you tell me – are these not some amazing Hollywood men?
 
@@ -66,22 +66,20 @@ Hugh Jackson is definitely one of the top Hollywood men with alpha swagger – a
 
 There are a lot of hot Hollywood men with alpha male tendencies playing the game these days. Some are real gentlemen, while others … aren’t. So, while beta males are getting a lot of attention – and good for them, because geek chic is hot – you can’t count leading Hollywood men out of the race just yet. Tell me, did your favorite Hollywood men make the list? Add on if they didn’t!
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/187321413/)
-
 ## Related Posts
 
 - [sexy men hollywood](https://celebs.allwomenstalk.com/hottest-men-in-hollywood/)
-- [most scandalous celebrities](https://celebs.allwomenstalk.com/most-scandalous-celebrity-sex-tapes/)
-- [ray kroc's wives](https://celebs.allwomenstalk.com/celebrities-with-addictions/)
-- [actress like sandra bullock](https://celebs.allwomenstalk.com/and-fabulous-7-female-celebrities-that-look-better-than-ever/)
-- [25 Most Unique Celebrity Baby Names ...](https://celebs.allwomenstalk.com/25-most-unique-celebrity-baby-names/)
-- [8 Celebrities Who Have Aged Beautifully ...](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
-- [highest earning celebrities](https://celebs.allwomenstalk.com/highest-earning-celebrities-of/)
 - [iq actors](https://celebs.allwomenstalk.com/25-smartest-celebrities/)
-- [most popular person](https://celebs.allwomenstalk.com/gorgeous-full-figured-celebrities/)
+- [25 Most Unique Celebrity Baby Names](https://celebs.allwomenstalk.com/25-most-unique-celebrity-baby-names/)
+- [most scandalous celebrities](https://celebs.allwomenstalk.com/most-scandalous-celebrity-sex-tapes/)
+- [actress like sandra bullock](https://celebs.allwomenstalk.com/and-fabulous-7-female-celebrities-that-look-better-than-ever/)
+- [8 Celebrities Who Have Aged Beautifully](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
+- [highest earning celebrities](https://celebs.allwomenstalk.com/highest-earning-celebrities-of/)
+- [ray kroc's wives](https://celebs.allwomenstalk.com/celebrities-with-addictions/)
 - [cute guys wearing skirts](https://celebs.allwomenstalk.com/sexiest-celebrity-men-in-skirts/)
-- [Top 10 Sexy Women in Hollywood ...](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
-- [9 Very Brainy Movie Stars ...](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
+- [most popular person](https://celebs.allwomenstalk.com/gorgeous-full-figured-celebrities/)
+- [Top 10 Sexy Women in Hollywood](https://movies.allwomenstalk.com/top-10-sexy-women-in-hollywood/)
+- [9 Very Brainy Movie Stars](https://movies.allwomenstalk.com/very-brainy-movie-stars/)
 
 ## Site Information
 
