@@ -1,12 +1,12 @@
 ---
-title: "7 Inspiring Celebrities of 2011 ..."
-description: "Dr. Martin Luther King, Jr; Hannah and Olivia from “Biggest Loser”; Jennifer Aniston; Lady Gaga; Oprah Winfrey"
+title: "7 Inspiring Celebrities of 2011"
+description: "Celebrities of 2011… how do I pick just 7 of them that inspire me?"
 url: "https://celebs.allwomenstalk.com/inspiring-celebrities-of/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Inspiring Celebrities of 2011 ...
+# 7 Inspiring Celebrities of 2011
 
 Celebrities of 2011… how do I pick just 7 of them that inspire me? There are so many inspiring celebs, it wasn’t easy, but I’ve thought long and hard about it, done loads of research, agonized over making some necessary cuts, but here they are. These are my picks for the top 7 most inspiring celebrities of 2011.
 
@@ -40,22 +40,20 @@ I know what you’re thinking. Yes, I am an adult woman who finds young, squeaky
 
 Whether you love them or loathe them, these are the celebs that have inspired me this year. Which of these inspirational celebrities of 2011 are your favorites? Or is there someone, a favorite celeb or public figure, that’s inspired you more? Please share!
 
-Top image source: [ondosdepantalla](https://goo.gl/9OFy8m)
-
 ## Related Posts
 
-- [4 Celebs That Shot to Fame after Cosmetic Surgery....](https://celebs.allwomenstalk.com/celebs-that-shot-to-fame-after-cosmetic-surgery/)
+- [4 Celebs That Shot to Fame after Cosmetic Surgery](https://celebs.allwomenstalk.com/celebs-that-shot-to-fame-after-cosmetic-surgery/)
 - [olivia wilde bangs](https://celebs.allwomenstalk.com/celebrities-proving-that-bangs-are-back/)
 - [beautiful actress under 25](https://celebs.allwomenstalk.com/25-hottest-female-celebrities-under-25/)
 - [weather girl wardrobe malfunctions](https://celebs.allwomenstalk.com/25-celebrity-wardrobe-malfunctions/)
 - [christopher walken angelina jolie](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
-- [7 Awesomely Impressive Celebrity Entrepreneurs ...](https://celebs.allwomenstalk.com/awesomely-impressive-celebrity-entrepreneurs/)
+- [7 Awesomely Impressive Celebrity Entrepreneurs](https://celebs.allwomenstalk.com/awesomely-impressive-celebrity-entrepreneurs/)
 - [model off duty look](https://celebs.allwomenstalk.com/celebrities-with-excellent-off-duty-style/)
 - [who are the nicest celebrity chefs](https://cooking.allwomenstalk.com/7-best-celebrity-chefs/)
 - [smoking cigarette quotes](https://celebs.allwomenstalk.com/celebrity-smoking-quotes/)
 - [jenna fischer coconut water](https://celebs.allwomenstalk.com/most-recent-celebrity-moms/)
-- [7 Celebrity Weddings to Watch for in 2011 ...](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
-- [7 of My Favorite Celebrities ...](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
+- [7 Celebrity Weddings to Watch for in 2011](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
+- [7 of My Favorite Celebrities](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
 
 ## Site Information
 
