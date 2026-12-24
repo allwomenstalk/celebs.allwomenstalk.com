@@ -1,12 +1,12 @@
 ---
-title: "8 Celebrity Smoking Quotes ..."
-description: "Brooke Shields; Matt Lauer; Arturo Toscanini; Katharine Whitehorn; Oscar Wilde"
+title: "8 Celebrity Smoking Quotes"
+description: "Last week, the FDA released a series of new warning labels for cigarettes and other tobacco products, causing quite a stir with the graphic images and…"
 url: "https://celebs.allwomenstalk.com/celebrity-smoking-quotes/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Celebrity Smoking Quotes ...
+# 8 Celebrity Smoking Quotes
 
 Last week, the FDA released a series of new warning labels for cigarettes and other tobacco products, causing quite a stir with the graphic images and stark warnings. For decades, celebrities have come down on one side or the other about smoking, from gorgeous actresses Brooke Shields and Michelle Pfeiffer to famous writers Oscar Wilde and Kurt Vonnegut. Exactly what do our favorite celebs have to say about smoking, one way or the other? Here are 8 of my favorite celebrity smoking quotes.
 
@@ -26,7 +26,7 @@ Toscanini, famed for his photographic memory as well as his intense conducting s
 
 ## 4. Katharine Whitehorn
 
-I adore Kathartine Whitehorn, and think of her as something of a role model. She’s charming, witty, and an all-around “slovenly woman.” What did she once have to say about smoking? “There are some circles in America where it seems to be more socially acceptable to carry a hand-gun than a packet of cigarettes.” She’s right, of course - here in Michigan, we recently passed a law that makes it illegal to smoke in bars and restaurants, but I’m sure it’s still okay to carry a hand-gun. For the record, I love the ban.
+I adore Kathartine Whitehorn, and think of her as something of a role model. She’s charming, witty, and an all-around “slovenly woman.” What did she once have to say about smoking? “There are some circles in America where it seems to be more socially acceptable to carry a hand-gun than a packet of cigarettes.” She���s right, of course - here in Michigan, we recently passed a law that makes it illegal to smoke in bars and restaurants, but I’m sure it’s still okay to carry a hand-gun. For the record, I love the ban.
 
 ## 5. Oscar Wilde
 
@@ -46,22 +46,20 @@ Star of several films, as well as TV’s “Grey’s Anatomy,” Katherine Heigl
 
 After reading these 8 celebrity smoking quotes, it’s amazing to me how many of my favorite celebs have weighed in one way or the other - we all agree it’s bad for us, but for some reason, celebrities have a harder time giving it up, or, on the other hand, they’re vehement against it from the start - who knew it was such a polarizing issue? Which of these celebrity smoking quotes do you like best? Or do you have another one to share?
 
-Top image source: _actress.glowclick.com_
-
 ## Related Posts
 
-- [soulmte](https://celebs.allwomenstalk.com/sexiest-athletes-of/)
-- [best celebrity diets](https://celebs.allwomenstalk.com/top-bizarre-celebrity-diets/)
-- [celebrity marriage proposals](https://celebs.allwomenstalk.com/inspiring-and-sweet-celebrity-marriage-proposals/)
-- [down to earth actresses](https://celebs.allwomenstalk.com/most-down-to-earth-celebrities/)
-- [7 Greatly Astonishing Celebrity Scandals ...](https://celebs.allwomenstalk.com/greatly-astonishing-celebrity-scandals/)
 - [jenna fischer coconut water](https://celebs.allwomenstalk.com/most-recent-celebrity-moms/)
+- [7 Greatly Astonishing Celebrity Scandals](https://celebs.allwomenstalk.com/greatly-astonishing-celebrity-scandals/)
+- [soulmte](https://celebs.allwomenstalk.com/sexiest-athletes-of/)
 - [philantrophists](https://celebs.allwomenstalk.com/top-celebrity-philantrophists/)
 - [celebrity wedding favors](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
 - [female celebrity smokers uk](https://celebs.allwomenstalk.com/women-celebrities-who-smoke/)
-- [8 Celebrity Pictures to Enjoy Today ...](https://celebs.allwomenstalk.com/celebrity-pictures-to-enjoy-today/)
-- [5 Cool Edward Quotes ...](https://twilight.allwomenstalk.com/5-cool-edward-quotes/)
-- [9 Amazing Quotes from Movies That I Can Relate to ...](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
+- [down to earth actresses](https://celebs.allwomenstalk.com/most-down-to-earth-celebrities/)
+- [8 Celebrity Pictures to Enjoy Today](https://celebs.allwomenstalk.com/celebrity-pictures-to-enjoy-today/)
+- [celebrity marriage proposals](https://celebs.allwomenstalk.com/inspiring-and-sweet-celebrity-marriage-proposals/)
+- [best celebrity diets](https://celebs.allwomenstalk.com/top-bizarre-celebrity-diets/)
+- [5 Cool Edward Quotes](https://twilight.allwomenstalk.com/5-cool-edward-quotes/)
+- [9 Amazing Quotes from Movies That I Can Relate to](https://movies.allwomenstalk.com/amazing-quotes-from-movies-that-i-can-relate-to/)
 
 ## Site Information
 
