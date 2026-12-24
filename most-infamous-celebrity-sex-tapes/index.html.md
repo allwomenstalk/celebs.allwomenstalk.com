@@ -1,12 +1,12 @@
 ---
-title: "7 Most Infamous Celebrity Sex Tapes ..."
-description: "Pamela Anderson and Tommy Lee; Pamela Anderson and Bret Michaels; Paris Hilton and Rick Salomon; Kim Kardashian and Ray J; Severina Vuckovic"
+title: "7 Most Infamous Celebrity Sex Tapes"
+description: "Sex tapes and more sex tapes…will there ever be an end?"
 url: "https://celebs.allwomenstalk.com/most-infamous-celebrity-sex-tapes/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Most Infamous Celebrity Sex Tapes ...
+# 7 Most Infamous Celebrity Sex Tapes
 
 Sex tapes and more sex tapes…will there ever be an end? I believe not, considering that sex and voyeurism have been around as long as mankind himself, and will last as long as he exists. All that was needed was the technology. Now, making sex tapes and somehow getting them leaked on to the internet is a commercial strategy for aspiring stars, especially the women. However, this is not to say that all sex tapes are deliberately leaked by the female participant. Far from it. The business of sex tapes has seen a lot of bitterness and controversy, including some ugly legal battles and millions of dollars changing hands. Here are the 7 most infamous celebrity sex tapes.
 
@@ -60,22 +60,20 @@ Yes, the Jimi Hendrix of your parents younger days! A collector of music memorab
 
 Naturally, more tapes will come up, and this can pretty much be regarded as a list in progress. A decade down the line, you can expect at least 10 new names to feature amongst the most infamous celebrity sex tapes. What other infamous sex tapes can you think of?
 
-Top image source: [4.bp.blogspot.com](http://4.bp.blogspot.com/_HnXrVJR77Xw/TBD4H9HClbI/AAAAAAAAAmk/N5bRlkAyTpM/s1600/pamela+anderson+tattoos12.jpg)
-
 ## Related Posts
 
-- [8 Celebrities Who Have Aged Beautifully ...](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
-- [actress like sandra bullock](https://celebs.allwomenstalk.com/and-fabulous-7-female-celebrities-that-look-better-than-ever/)
-- [iq actors](https://celebs.allwomenstalk.com/25-smartest-celebrities/)
-- [25 Most Unique Celebrity Baby Names ...](https://celebs.allwomenstalk.com/25-most-unique-celebrity-baby-names/)
 - [celebritytrends](https://celebs.allwomenstalk.com/awfully-outrageous-celebrity-trends-i-hate/)
 - [alpha male example](https://celebs.allwomenstalk.com/adorable-and-incredibly-gorgeous-alpha-males-in-hollywood/)
 - [sexy men hollywood](https://celebs.allwomenstalk.com/hottest-men-in-hollywood/)
+- [iq actors](https://celebs.allwomenstalk.com/25-smartest-celebrities/)
+- [25 Most Unique Celebrity Baby Names](https://celebs.allwomenstalk.com/25-most-unique-celebrity-baby-names/)
+- [most scandalous celebrities](https://celebs.allwomenstalk.com/most-scandalous-celebrity-sex-tapes/)
+- [actress like sandra bullock](https://celebs.allwomenstalk.com/and-fabulous-7-female-celebrities-that-look-better-than-ever/)
+- [8 Celebrities Who Have Aged Beautifully](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
 - [highest earning celebrities](https://celebs.allwomenstalk.com/highest-earning-celebrities-of/)
 - [ray kroc's wives](https://celebs.allwomenstalk.com/celebrities-with-addictions/)
-- [most scandalous celebrities](https://celebs.allwomenstalk.com/most-scandalous-celebrity-sex-tapes/)
-- [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
-- [7 Hottest Nude Movie Scenes ...](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
+- [7 Biggest Celebrity Weddings](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
+- [7 Hottest Nude Movie Scenes](https://movies.allwomenstalk.com/hottest-nude-movie-scenes/)
 
 ## Site Information
 
