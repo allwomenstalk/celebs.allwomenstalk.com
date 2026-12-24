@@ -1,12 +1,12 @@
 ---
-title: "10 Big Celebrity News of 2011 ..."
-description: "William + Kate = Forever; Amy Winehouse Dies; The Kardashian Fiasco; Beyonce Announces Her Bump; Justin Bieber is a Babydaddy"
+title: "10 Big Celebrity News of 2011"
+description: "Celebrity News 2011 was all about marriages, divorces, hook ups, breakups, and all kinds of scandals."
 url: "https://celebs.allwomenstalk.com/big-celebrity-news-of/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Big Celebrity News of 2011 ...
+# 10 Big Celebrity News of 2011
 
 **Celebrity News 2011** was all about marriages, divorces, hook ups, breakups, and all kinds of scandals. With the year so recently ended, lots of outlets are putting together **celebrity news 2011** lists, and my, are they just scandalous! Of course the scandals always draw more interest than the good news, but I'm going to try to put together a mix of both. After all, you have to be glad when good things happen to your favorite celebs. So sit back, try not to be drinking anything, and take a look at my **celebrity news 2011** list of the good, the bad, and the ugly!
 
@@ -52,22 +52,20 @@ This is newsworthy because Arnold was married to Maria Shriver. You know, member
 
 **Celebrity news 2011**: like I said, some of it was good, some of it was bad, and some of it was downright ugly. While most **celebrity news 2011** lists just incorporate the bad and the ugly, I think it's important to celebrate the triumphs and mourn the tragedies as well. It's not just about who broke up, who acted a fool, and who went to jail, after all. What other items would you like to see on the **celebrity news 2011** edition?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/20513258)
-
 ## Related Posts
 
-- [Play Catch-up with Your Favorite Reality Stars!](https://allwomenstalk.com/play-catch-up-with-your-favorite-reality-stars/)
-- [popbyes](https://allwomenstalk.com/kate-winslets-hollywood-life/)
-- [Most Fashionable Celebrity Parents](https://allwomenstalk.com/most-fashionable-celebrity-parents/)
-- [most famous affairs](https://love.allwomenstalk.com/extraordinary-famous-love-affairs/)
-- [Publicists Publicizing Themselves ...](https://allwomenstalk.com/publicists-publicizing-themselves/)
-- [Lepaparazzi News Update: the '10' List: Hollywood'...](https://allwomenstalk.com/lepaparazzi-news-update-the-10-list-hollywoods-weekly-buzz/)
-- [5 Pieces to a Celeb Look for Less ...](https://fashion.allwomenstalk.com/pieces-to-a-celeb-look-for-less-2/)
-- [sundance film festival outfits](https://allwomenstalk.com/star-sightings-at-the-sundance-film-festival-january-18-22/)
 - [celebrity cancer survivors](https://celebs.allwomenstalk.com/wonderfully-remarkable-celebrity-cancer-survivor-stories/)
+- [most famous affairs](https://love.allwomenstalk.com/extraordinary-famous-love-affairs/)
+- [sundance film festival outfits](https://allwomenstalk.com/star-sightings-at-the-sundance-film-festival-january-18-22/)
 - [bob hope chrysler classic](https://allwomenstalk.com/celebrity-stalking-at-the-bob-hope-chrysler-classic/)
-- [Highest Earning Celebrities of 2010...](https://celebs.allwomenstalk.com/highest-earning-celebrities-of/)
-- [7 Inspiring Celebrities of 2011 ...](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
+- [popbyes](https://allwomenstalk.com/kate-winslets-hollywood-life/)
+- [Lepaparazzi News Update: the '10' List: Hollywood's Weekly Buzz](https://allwomenstalk.com/lepaparazzi-news-update-the-10-list-hollywoods-weekly-buzz/)
+- [Play Catch-up with Your Favorite Reality Stars!](https://allwomenstalk.com/play-catch-up-with-your-favorite-reality-stars/)
+- [Most Fashionable Celebrity Parents](https://allwomenstalk.com/most-fashionable-celebrity-parents/)
+- [5 Pieces to a Celeb Look for Less](https://fashion.allwomenstalk.com/pieces-to-a-celeb-look-for-less-2/)
+- [Publicists Publicizing Themselves](https://allwomenstalk.com/publicists-publicizing-themselves/)
+- [Highest Earning Celebrities of 2010](https://celebs.allwomenstalk.com/highest-earning-celebrities-of/)
+- [7 Inspiring Celebrities of 2011](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
 
 ## Site Information
 
