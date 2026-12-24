@@ -1,12 +1,12 @@
 ---
-title: "7 Celebrity Weddings to Watch for in 2011 ..."
-description: "Will & Kate; Nick & Vanessa; Ali & Roberto; Jessica & Eric; LeAnn and Eddie"
+title: "7 Celebrity Weddings to Watch for in 2011"
+description: "I have a few guilty pleasures I indulge in once in a while."
 url: "https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Celebrity Weddings to Watch for in 2011 ...
+# 7 Celebrity Weddings to Watch for in 2011
 
 I have a few guilty pleasures I indulge in once in a while. One of them is a shameless obsession with chocolate, and the other is following and watching celebrity weddings, from the proposals to the planning to the big event itself. 2011 is set to be a big year for celeb weddings, too, and I’m already excited for a slew of them, one after the other, from a Prince to a reality TV star to a rocker. Here are 7 celebrity weddings to watch for in 2011… are you ready for some romance?
 
@@ -47,22 +47,20 @@ Though they’ve only been engaged since 2009, speculation was rife that this co
 
 With so many romantic, lush, extravagant celeb weddings to look forward to this year, including one fit for a soon-to-be Princess, is it any wonder the gossip mags and blogs are on overdrive? I can’t wait for the royal wedding, but which of these celebrity weddings are you most excited about… or is there another one I’ve left off my list for 2011? Please share!
 
-Top image source: _thecelebrityplanet.com_
-
 ## Related Posts
 
-- [men who look better with age](https://celebs.allwomenstalk.com/celebrity-men-that-look-better-with-age/)
-- [celebrity marriage proposals](https://celebs.allwomenstalk.com/inspiring-and-sweet-celebrity-marriage-proposals/)
-- [celebrities with body parts insured](https://celebs.allwomenstalk.com/top-celebrity-insured-body-parts/)
-- [8 Celebrity Pictures to Enjoy Today ...](https://celebs.allwomenstalk.com/celebrity-pictures-to-enjoy-today/)
-- [famous people who smoke weed](https://celebs.allwomenstalk.com/celebrities-who-smoke-weed/)
-- [best celebrity diets](https://celebs.allwomenstalk.com/top-bizarre-celebrity-diets/)
 - [female celebrity smokers uk](https://celebs.allwomenstalk.com/women-celebrities-who-smoke/)
-- [is mario lopez still married](https://celebs.allwomenstalk.com/extremely-short-celebrity-marriages/)
 - [down to earth actresses](https://celebs.allwomenstalk.com/most-down-to-earth-celebrities/)
-- [7 Celebrities I Would like to Hang with ...](https://celebs.allwomenstalk.com/7-celebrities-i-would-like-to-hang-with/)
-- [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
-- [7 Inspiring Celebrities of 2011 ...](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
+- [8 Celebrity Pictures to Enjoy Today](https://celebs.allwomenstalk.com/celebrity-pictures-to-enjoy-today/)
+- [celebrity marriage proposals](https://celebs.allwomenstalk.com/inspiring-and-sweet-celebrity-marriage-proposals/)
+- [best celebrity diets](https://celebs.allwomenstalk.com/top-bizarre-celebrity-diets/)
+- [men who look better with age](https://celebs.allwomenstalk.com/celebrity-men-that-look-better-with-age/)
+- [7 Celebrities I Would like to Hang with](https://celebs.allwomenstalk.com/7-celebrities-i-would-like-to-hang-with/)
+- [famous people who smoke weed](https://celebs.allwomenstalk.com/celebrities-who-smoke-weed/)
+- [celebrities with body parts insured](https://celebs.allwomenstalk.com/top-celebrity-insured-body-parts/)
+- [is mario lopez still married](https://celebs.allwomenstalk.com/extremely-short-celebrity-marriages/)
+- [7 Biggest Celebrity Weddings](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
+- [7 Inspiring Celebrities of 2011](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
 
 ## Site Information
 
