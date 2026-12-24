@@ -1,12 +1,12 @@
 ---
-title: "7 Sweetly Sexy Hollywood Beta Males ..."
-description: "Michael Cera; Jason Segel; Neil Patrick Harris; Seth Rogan; John Cusack"
+title: "7 Sweetly Sexy Hollywood Beta Males"
+description: "Sexy Hollywood Males are changing, in terms of what women like. I recently wrote a bit of an ode to alpha males, because they're losing a lot of love."
 url: "https://celebs.allwomenstalk.com/sweetly-sexy-hollywood-beta-males/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Sweetly Sexy Hollywood Beta Males ...
+# 7 Sweetly Sexy Hollywood Beta Males
 
 Sexy Hollywood Males are changing, in terms of what women like. I recently wrote a bit of an ode to alpha males, because they're losing a lot of love. They are still hot – I mean, Brad, George, and Leo are still seriously sexy Hollywood males. But myself? I'm a geek chic kind of girl. Give me an adorably dorky beta male any day of the week! For that reason, here are some sexy Hollywood males that fall into the beta category, and are more adorable for it.
 
@@ -54,22 +54,20 @@ Another Freaks and Geeks alum! Even though James is indisputably sexy, he's stil
 
 Sexy Hollywood males don't have to be buff, muscular, or smoldering. They don't have to star in action movies – or, if they do, they don't have to be pumped up like crazy. Look at Michael Cera! Many sexy Hollywood males of today are just average, every day guys who have a special quality – sharp wit, a keen sense of humor, a nerdy beauty – that makes them stand out from their alpha male counterparts. Andy Samberg, the entire cast of The Office, there are tons more and they're all sexy in their own way. So what kind of sexy Hollywood males do you prefer, alpha men or beta boys?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/17239017)
-
 ## Related Posts
 
-- [katharine hepburn height weight](https://celebs.allwomenstalk.com/enduring-celebrity-myths/)
-- [beautiful actress under 25](https://celebs.allwomenstalk.com/25-hottest-female-celebrities-under-25/)
 - [worst table manners](https://celebs.allwomenstalk.com/celebrities-with-awful-table-manners/)
+- [katharine hepburn height weight](https://celebs.allwomenstalk.com/enduring-celebrity-myths/)
 - [matt damon buzz cut](https://celebs.allwomenstalk.com/celebrity-haircuts-this-week/)
 - [lucille ball debra messing](https://celebs.allwomenstalk.com/celebs-that-rock-red-hair/)
-- [4 Celebs That Shot to Fame after Cosmetic Surgery....](https://celebs.allwomenstalk.com/celebs-that-shot-to-fame-after-cosmetic-surgery/)
+- [inspiring celebrities](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
+- [4 Celebs That Shot to Fame after Cosmetic Surgery](https://celebs.allwomenstalk.com/celebs-that-shot-to-fame-after-cosmetic-surgery/)
+- [olivia wilde bangs](https://celebs.allwomenstalk.com/celebrities-proving-that-bangs-are-back/)
+- [beautiful actress under 25](https://celebs.allwomenstalk.com/25-hottest-female-celebrities-under-25/)
 - [weather girl wardrobe malfunctions](https://celebs.allwomenstalk.com/25-celebrity-wardrobe-malfunctions/)
 - [christopher walken angelina jolie](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
-- [inspiring celebrities](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
-- [olivia wilde bangs](https://celebs.allwomenstalk.com/celebrities-proving-that-bangs-are-back/)
-- [5 Hot Vampire Guys from the Twilight Series ...](https://twilight.allwomenstalk.com/5-hot-vampire-guys-from-the-twilight-series/)
-- [5 Sexy Vampires ...](https://twilight.allwomenstalk.com/5-sexy-vampires/)
+- [5 Hot Vampire Guys from the Twilight Series](https://twilight.allwomenstalk.com/5-hot-vampire-guys-from-the-twilight-series/)
+- [5 Sexy Vampires](https://twilight.allwomenstalk.com/5-sexy-vampires/)
 
 ## Site Information
 
