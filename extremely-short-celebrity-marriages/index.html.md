@@ -1,12 +1,12 @@
 ---
-title: "10 Extremely Short Celebrity Marriages ..."
-description: "Rudolph Valentino and Jean Acker < 1 Day; Robin Givens and Svetozar Marinkovic: 1 Day; Zsa Zsa Gabor and Felipe De Alba: 1 Day"
+title: "10 Extremely Short Celebrity Marriages"
+description: "Celebrity Marriages are a guilty obsession for many people … myself included."
 url: "https://celebs.allwomenstalk.com/extremely-short-celebrity-marriages/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Extremely Short Celebrity Marriages ...
+# 10 Extremely Short Celebrity Marriages
 
 Celebrity Marriages are a guilty obsession for many people … myself included. The recent Kim Kardashian + Kris Humphries = 4ever (wherein the value of “4ever” is less than or equal to 72 days) brought the subject to the fore, especially since so many people still don't have the freedom to get married. Now, aside from that bit of snark right up there, I promised myself I wouldn't talk about Kim. However, other notoriously short celebrity marriages. In fact, I thought it would be interested to take a look at the shortest celebrity marriages. Some of these numbers are seriously surprising!
 
@@ -52,22 +52,20 @@ Last but not least, we finally have a celebrity couple that broke a month. It's 
 
 Celebrity marriages are always pop culture fodder. People love to hear about them, talk about them, and lay down bets on how long they'll last. I can kind of understand why the majority of celebrity marriages don't last, especially when they occur between costars – you spend so much time with someone, in such an intense environment, of course it feels like love. And hey, Kim and Kris beat the longest short union by 40 days! Are there any celebrity marriages in which you're really interested?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/15150212)
-
 ## Related Posts
 
-- [alpha male example](https://celebs.allwomenstalk.com/adorable-and-incredibly-gorgeous-alpha-males-in-hollywood/)
 - [series with hot male leads](https://celebs.allwomenstalk.com/hottest-actors-from-tv-shows/)
-- [iq actors](https://celebs.allwomenstalk.com/25-smartest-celebrities/)
 - [celebrity sez tapes](https://celebs.allwomenstalk.com/most-infamous-celebrity-sex-tapes/)
-- [8 Celebrities Who Have Aged Beautifully ...](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
 - [celebritytrends](https://celebs.allwomenstalk.com/awfully-outrageous-celebrity-trends-i-hate/)
+- [alpha male example](https://celebs.allwomenstalk.com/adorable-and-incredibly-gorgeous-alpha-males-in-hollywood/)
 - [sexy men hollywood](https://celebs.allwomenstalk.com/hottest-men-in-hollywood/)
+- [iq actors](https://celebs.allwomenstalk.com/25-smartest-celebrities/)
+- [25 Most Unique Celebrity Baby Names](https://celebs.allwomenstalk.com/25-most-unique-celebrity-baby-names/)
 - [most scandalous celebrities](https://celebs.allwomenstalk.com/most-scandalous-celebrity-sex-tapes/)
 - [actress like sandra bullock](https://celebs.allwomenstalk.com/and-fabulous-7-female-celebrities-that-look-better-than-ever/)
-- [25 Most Unique Celebrity Baby Names ...](https://celebs.allwomenstalk.com/25-most-unique-celebrity-baby-names/)
-- [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
-- [7 Recent Celebrity Breakups ...](https://celebs.allwomenstalk.com/recent-celebrity-breakups/)
+- [8 Celebrities Who Have Aged Beautifully](https://celebs.allwomenstalk.com/celebrities-who-have-aged-beautifully/)
+- [7 Biggest Celebrity Weddings](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
+- [7 Recent Celebrity Breakups](https://celebs.allwomenstalk.com/recent-celebrity-breakups/)
 
 ## Site Information
 
