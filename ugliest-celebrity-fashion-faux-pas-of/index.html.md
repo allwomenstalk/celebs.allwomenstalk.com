@@ -1,12 +1,12 @@
 ---
-title: "10 Ugliest Celebrity Fashion Faux Pas of 2011 ..."
-description: "Katy Perry's Smurf Dress; Emma Stone's Hot Pink Disaster; Ginnifer Goodwin's Yellow Celebrity Fashion Faux Pas; Melissa George's Night Gown"
+title: "10 Ugliest Celebrity Fashion Faux Pas of 2011"
+description: "Celebrity Fashion Faux Pas happen every single week, it seems like."
 url: "https://celebs.allwomenstalk.com/ugliest-celebrity-fashion-faux-pas-of/"
 category: "celebs"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Ugliest Celebrity Fashion Faux Pas of 2011 ...
+# 10 Ugliest Celebrity Fashion Faux Pas of 2011
 
 Celebrity Fashion Faux Pas happen every single week, it seems like. You can't expect celebrities to swing aces all the time, but there are occasions when you just have to wonder why they or their stylists chose certain outfits. Is committing a celebrity fashion faux pas thus the end of the world? Absolutely not. I particularly love those stars who are actually glad to make a Worst Dressed list, because they recognize that, hey! At least they're being original! That being said, I hope the stars mentioned in this list of the ugliest celebrity fashion faux pas of 2011 will accept the title in the spirit in which it is given!
 
@@ -72,22 +72,20 @@ I don't like jumpsuits either. And printed jumpsuits are the worst. I do not und
 
 Honestly, I don't think half these celebrity fashion faux pas are that bad. They may be ugly, sure, but like say, they're also highly original. Fashion is so subjective that “ugly,” “beautiful,” and “unique” are always matters of opinion. Forget about celebrity fashion faux pas, I've seen some pretty ugly outfits on the runways, too, and plenty of fashionistas rave about them. So let me have it, y'all! Do you think these are really celebrity fashion faux pas, or do you think they're fabulous?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/12496968)
-
 ## Related Posts
 
-- [iconic red carpet outfits](https://celebs.allwomenstalk.com/iconic-red-carpet-celebrity-looks/)
-- [Grammy 2011 Nominations: Eminem's Leads the Way .....](https://celebs.allwomenstalk.com/grammy-nominations-eminems-leads-the-way/)
-- [vanity fair best dressed](https://celebs.allwomenstalk.com/people-who-made-it-on-vanity-fairs-best-dressed-list/)
-- [The Oscar Race is on...](https://celebs.allwomenstalk.com/the-oscar-race-is-on/)
-- [most stylish actresses](https://celebs.allwomenstalk.com/most-stylish-female-celebrities-of/)
-- [golden globes 2011](https://celebs.allwomenstalk.com/golden-globe-nominations/)
 - [nf face makeup](https://celebs.allwomenstalk.com/celebrity-fashion-face-off-pick-your-winners/)
-- [The King's Speech Leads the SAG Nominations...](https://celebs.allwomenstalk.com/the-kings-speech-leads-the-sag-nominations/)
+- [golden globes 2011](https://celebs.allwomenstalk.com/golden-globe-nominations/)
 - [emma watson harry potter premiere outfits](https://celebs.allwomenstalk.com/emma-watsons-red-carpet-looks-for-harry-potter/)
-- [25 Oscar Nominees Who Should Win This Year ...](https://bilbr.com/25-oscar-nominees-who-should-win-this-year/)
-- [Pick Worst Dressed at the Chanel Fall/Winter 2010-...](https://celebs.allwomenstalk.com/chanel-fallwinter/)
-- [The Best Dressed Women of 2010 ...](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
+- [most stylish actresses](https://celebs.allwomenstalk.com/most-stylish-female-celebrities-of/)
+- [25 Oscar Nominees Who Should Win This Year](https://bilbr.com/25-oscar-nominees-who-should-win-this-year/)
+- [Grammy 2011 Nominations: Eminem's Leads the Way](https://celebs.allwomenstalk.com/grammy-nominations-eminems-leads-the-way/)
+- [The King's Speech Leads the SAG Nominations](https://celebs.allwomenstalk.com/the-kings-speech-leads-the-sag-nominations/)
+- [iconic red carpet outfits](https://celebs.allwomenstalk.com/iconic-red-carpet-celebrity-looks/)
+- [The Oscar Race is on](https://celebs.allwomenstalk.com/the-oscar-race-is-on/)
+- [vanity fair best dressed](https://celebs.allwomenstalk.com/people-who-made-it-on-vanity-fairs-best-dressed-list/)
+- [Pick Worst Dressed at the Chanel Fall/Winter 2010-11 Fashion Show](https://celebs.allwomenstalk.com/chanel-fallwinter/)
+- [The Best Dressed Women of 2010](https://celebs.allwomenstalk.com/the-best-dressed-women-of/)
 
 ## Site Information
 
